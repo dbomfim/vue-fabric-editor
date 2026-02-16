@@ -1,0 +1,7168 @@
+{
+  "root": "/home/dbomfim/projects/vue-fabric-editor",
+  "total_files": 153,
+  "total_comment_matches": 1066,
+  "files": [
+    {
+      "file": ".prettierrc.js",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 2,
+          "end_line": 2,
+          "text": "// 指定代码长度，超出换行"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 3,
+          "end_line": 3,
+          "text": "// tab 键的宽度"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 4,
+          "end_line": 4,
+          "text": "// 不使用tab"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 5,
+          "end_line": 5,
+          "text": "// 结尾加上分号"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 6,
+          "end_line": 6,
+          "text": "// 使用单引号"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 7,
+          "end_line": 7,
+          "text": "// 要求对象字面量属性是否使用引号包裹,(‘as-needed’: 没有特殊要求，禁止使用，'consistent': 保持一致 , preserve: 不限制，想用就用)"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 8,
+          "end_line": 8,
+          "text": "// jsx 语法中使用单引号"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 9,
+          "end_line": 9,
+          "text": "// 确保对象的最后一个属性后有逗号"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 10,
+          "end_line": 10,
+          "text": "// 大括号有空格 { name: 'rose' }"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "// 在多行JSX元素的最后一行追加 >"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "// 箭头函数，单个参数添加括号"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 13,
+          "end_line": 13,
+          "text": "// 是否严格按照文件顶部的特殊注释格式化代码"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 14,
+          "end_line": 14,
+          "text": "// 是否在格式化的文件顶部插入Pragma标记，以表明该文件被prettier格式化过了"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 15,
+          "end_line": 15,
+          "text": "// 按照文件原样折行"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 16,
+          "end_line": 16,
+          "text": "// html文件的空格敏感度，控制空格是否影响布局"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 17,
+          "end_line": 17,
+          "text": "// 结尾是 \\n \\r \\n\\r auto"
+        }
+      ]
+    },
+    {
+      "file": "README.md",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 9,
+          "end_line": 9,
+          "text": "//github.com/ikuaitu/vue-fabric-editor/blob/main/README-en.md)| 中文"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 13,
+          "end_line": 13,
+          "text": "//github.com/user-attachments/assets/4e519179-8d19-41cc-ad2b-a1d7ebc63836\" width=\"318px\" alt=\"开源图片编辑器\" />"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 20,
+          "end_line": 20,
+          "text": "//ikuaitu.github.io/vue-fabric-editor/\" target=\"_blank\">演示</a> · <a href=\"https://ikuaitu.github.io/doc/#/\"  target=\"_blank\">文档</a> · <a href=\"https://www.kuaitu.cc/\"  target=\"_blank\">商业版演示</a> · <a href=\"https://pro.kuaitu.cc/\"  target=\"_blank\">商业版介绍</a>"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 21,
+          "end_line": 21,
+          "text": "//new.kuaitu.cc/#/store\"  target=\"_blank\">商品DIY设计器</a> · <a href=\"https://ws0gdejldw.feishu.cn/docx/P8ZGdHQ9OoGxcaxyFYecXwO9nig?from=from_copylink\"  target=\"_blank\">DIY产品介绍</a></p>"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 40,
+          "end_line": 40,
+          "text": "//img.shields.io/website?url=http%3A%2F%2Fpro.kuaitu.cc%2F\" alt=\"快图设计网站\" />"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 47,
+          "end_line": 47,
+          "text": "//github.com/user-attachments/assets/2a41f5ac-2211-45b8-b683-ffbdf72e6d8b\" alt=\"演示\" />"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 55,
+          "end_line": 55,
+          "text": "//juejin.cn/post/7222141882515128375) · [介绍视频](https://www.bilibili.com/video/BV1US421A7TU/?spm_id_from=333.999.0.0)"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 93,
+          "end_line": 93,
+          "text": "// 安装pnpm"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 96,
+          "end_line": 96,
+          "text": "// 中国使用淘宝代理"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 106,
+          "end_line": 106,
+          "text": "//blog.kuaitu.cc](https://blog.kuaitu.cc/)。"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 108,
+          "end_line": 108,
+          "text": "//github.com/nihaojob/vue-fabric-editor/assets/13534626/25e9075e-f751-4110-aadd-30fe453e02d9\" width=\"500px\" alt=\"二维码\" />"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 114,
+          "end_line": 114,
+          "text": "//ws0gdejldw.feishu.cn/docx/GKmnddCgFokr4sxFeYNcoql1nAb) · [产品介绍](http://pro.kuaitu.cc/) · [演示](https://www.kuaitu.cc/)"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 126,
+          "end_line": 126,
+          "text": "//github.com/user-attachments/assets/5303395b-247d-45be-a411-ef27a389156c\" alt=\"开源图片编辑器\" />"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 131,
+          "end_line": 131,
+          "text": "//new.kuaitu.cc/#/store\"  target=\"_blank\">商品DIY设计器</a> · <a href=\"https://ws0gdejldw.feishu.cn/docx/P8ZGdHQ9OoGxcaxyFYecXwO9nig?from=from_copylink\"  target=\"_blank\">DIY产品介绍</a></p>"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 154,
+          "end_line": 154,
+          "text": "//juejin.cn/post/7155040639497797645)，"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 163,
+          "end_line": 163,
+          "text": "//github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/blob/main/README-zh_CN.md#%E6%8F%90%E9%97%AE%E7%9A%84%E6%99%BA%E6%85%A7)。"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 169,
+          "end_line": 169,
+          "text": "//github.com/liumingye)标尺功能作者。"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 170,
+          "end_line": 170,
+          "text": "//github.com/palxiao/poster-design/tree/main/packages/color-picker)设计编辑器的渐变组件。"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 175,
+          "end_line": 175,
+          "text": "//www.sunmao-design.top/sunmao/admin/assets/logo.896aa176.png\" width=\"50px\" alt=\"开源图片编辑器\" />"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 179,
+          "end_line": 179,
+          "text": "//raw.githubusercontent.com/rubickCenter/rubick/refs/heads/master/public/logo.png\" width=\"50px\" alt=\"开源图片编辑器\" />"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 183,
+          "end_line": 183,
+          "text": "//github.com/user-attachments/assets/0c6ed3c4-bc2b-49fb-854d-f9ed75a96121\" width=\"50px\" alt=\"开源图片编辑器\" />"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-09-11 17:07:42\n * @LastEditors: 秦少卫\n * @LastEditTime: 2025-02-20 14:10:05\n * @Description: file content\n-->"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 50,
+          "end_line": 51,
+          "text": "## 简介"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 56,
+          "end_line": 57,
+          "text": "### 特点"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 62,
+          "end_line": 63,
+          "text": "### 已有功能"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 87,
+          "end_line": 88,
+          "text": "## 使用"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 102,
+          "end_line": 103,
+          "text": "## 开发者服务"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 109,
+          "end_line": 110,
+          "text": "## 付费版本"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 128,
+          "end_line": 129,
+          "text": "## 商品/服装DIY设计器"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 134,
+          "end_line": 135,
+          "text": "## 二次元设计器"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 138,
+          "end_line": 142,
+          "text": "## 贡献指南"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 149,
+          "end_line": 150,
+          "text": "### 相关资料"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 166,
+          "end_line": 167,
+          "text": "## 致谢"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 171,
+          "end_line": 172,
+          "text": "## 友情赞助"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 185,
+          "end_line": 186,
+          "text": "## 管理员"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 191,
+          "end_line": 192,
+          "text": "## 贡献者"
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2023-03-07 00:00:38\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-26 14:10:57\n * @Description: file content\n-->"
+        }
+      ]
+    },
+    {
+      "file": ".eslintrc.js",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 30,
+          "end_line": 30,
+          "text": "// 强制统一返回值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 31,
+          "end_line": 31,
+          "text": "// 参数重新分配"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 32,
+          "end_line": 32,
+          "text": "// 使用下划线命名"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 38,
+          "end_line": 38,
+          "text": "// 开启组件需要多单词"
+        }
+      ]
+    },
+    {
+      "file": "vite.config.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 13,
+          "end_line": 13,
+          "text": "//导入包"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 33,
+          "end_line": 33,
+          "text": "// 一般更新imports启动一次即可"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 37,
+          "end_line": 37,
+          "text": "// 增加下面的配置项,这样在运行时就能检查eslint规范"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 90,
+          "end_line": 90,
+          "text": "// 自动添加前缀"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 97,
+          "end_line": 97,
+          "text": "// 所有主流浏览器最近2个版本"
+        }
+      ]
+    },
+    {
+      "file": "CONTRIBUTING.md",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 14,
+          "end_line": 14,
+          "text": "//github.com/nihaojob/vue-fabric-editor/labels/good%20first%20issue) 标记了一些比较容易修复的 bug 和小功能。这些 issue 可以很好地作为你的首次尝试。"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 1,
+          "end_line": 1,
+          "text": "# 贡献指南"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 4,
+          "end_line": 5,
+          "text": "## 快速上手"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 7,
+          "end_line": 8,
+          "text": "## 第一次贡献"
+        }
+      ]
+    },
+    {
+      "file": "README-en.md",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 32,
+          "end_line": 32,
+          "text": "//img.shields.io/website?url=http%3A%2F%2Fpro.kuaitu.cc%2F\" alt=\"快图设计网站\" />"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 39,
+          "end_line": 39,
+          "text": "//github.com/user-attachments/assets/2a41f5ac-2211-45b8-b683-ffbdf72e6d8b\" alt=\"演示\" />"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/Editor.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 23,
+          "end_line": 23,
+          "text": "// 自定义事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 25,
+          "end_line": 25,
+          "text": "// 自定义API"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 27,
+          "end_line": 27,
+          "text": "// 生命周期函数名"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 53,
+          "end_line": 53,
+          "text": "// 引入组件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 58,
+          "end_line": 58,
+          "text": "// 添加插件名称"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 76,
+          "end_line": 76,
+          "text": "// 获取插件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 83,
+          "end_line": 83,
+          "text": "// 检查组件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 86,
+          "end_line": 86,
+          "text": "//名称检查"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 104,
+          "end_line": 104,
+          "text": "// 绑定hooks方法"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 113,
+          "end_line": 113,
+          "text": "// hook 兼容非 Promise 返回值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 120,
+          "end_line": 120,
+          "text": "// 绑定快捷键"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 123,
+          "end_line": 123,
+          "text": "// 支持 keyup"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 130,
+          "end_line": 130,
+          "text": "// 保存组件自定义事件与API"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 136,
+          "end_line": 136,
+          "text": "// 代理API事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 147,
+          "end_line": 147,
+          "text": "// 右键菜单"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 165,
+          "end_line": 165,
+          "text": "// 渲染右键菜单"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 174,
+          "end_line": 174,
+          "text": "// 生命周期事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 190,
+          "end_line": 190,
+          "text": "// 解决 listener 为 undefined 的时候卸载错误"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/ServersPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 85,
+          "end_line": 85,
+          "text": "// 过滤掉辅助线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 114,
+          "end_line": 114,
+          "text": "// 设置path属性"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 127,
+          "end_line": 127,
+          "text": "// 确保元素存在id"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 132,
+          "end_line": 132,
+          "text": "// 收集所有路径文本元素i-text，并设置path为null"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 139,
+          "end_line": 139,
+          "text": "// hookTransform遍历"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 143,
+          "end_line": 143,
+          "text": "// 加载前钩子"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 146,
+          "end_line": 146,
+          "text": "// 把i-text对应的path加上"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 149,
+          "end_line": 149,
+          "text": "// 加载后钩子"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 151,
+          "end_line": 151,
+          "text": "// 修复导入带水印的json无法清除问题 #359"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 241,
+          "end_line": 241,
+          "text": "// 把文本text转为textgroup，让导入可以编辑"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-20 12:52:09\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-25 17:40:14\n * @Description: 内部插件\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 202,
+          "end_line": 206,
+          "text": "/**\n   * @description: 拖拽添加到画布\n   * @param {Event} event\n   * @param {Object} item\n   */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/ContextMenu.js",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 2,
+          "end_line": 8,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-05-25 22:33:23\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-03-17 19:00:29\n * @Description: 右键菜单\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/vite.config.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 10,
+          "end_line": 10,
+          "text": "//导入包"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 25,
+          "end_line": 25,
+          "text": "// 增加下面的配置项,这样在运行时就能检查eslint规范"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/eventType.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 8,
+          "end_line": 8,
+          "text": "// 选择模式"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 15,
+          "end_line": 15,
+          "text": "// 选择事件（用于广播）"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-04-10 14:00:05\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-04-10 14:01:39\n * @Description: 事件类型\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/Instance.ts",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-04-10 15:38:47\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-22 11:56:28\n * @Description: 类型文件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/index.ts",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-02-03 23:29:34\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-06 12:36:22\n * @Description: 核心入口文件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 7,
+          "end_line": 7,
+          "text": "// 插件名称"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 9,
+          "end_line": 9,
+          "text": "// 挂载API名称"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "// 发布事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 13,
+          "end_line": 13,
+          "text": "// 快捷键 keyCode hotkeys-js"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 15,
+          "end_line": 15,
+          "text": "// 私有属性"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 19,
+          "end_line": 19,
+          "text": "// 初始化"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 22,
+          "end_line": 22,
+          "text": "// 可插入外部配置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 26,
+          "end_line": 26,
+          "text": "// 钩子函数 hookImportAfter/hookSaveBefore/hookSaveAfter Promise"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 31,
+          "end_line": 31,
+          "text": "// 挂载API方法"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 36,
+          "end_line": 36,
+          "text": "// 私有方法 + 发布事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 42,
+          "end_line": 42,
+          "text": "// 右键菜单"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 47,
+          "end_line": 47,
+          "text": "// 分割线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 68,
+          "end_line": 68,
+          "text": "// 快捷键"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 70,
+          "end_line": 70,
+          "text": "// eventName：hotkeys中的属性 backspace、space"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 71,
+          "end_line": 71,
+          "text": "// type：keyUp keyDown"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 72,
+          "end_line": 72,
+          "text": "// code：hotkeys-js Code"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 78,
+          "end_line": 78,
+          "text": "// 注销"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/ImageStroke.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 78,
+          "end_line": 78,
+          "text": "// 描边等于0 说明关闭了开关或者不需要描边  直接从原图绘制"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 8,
+          "text": "/*\n * @Author: June 1601745371@qq.com\n * @Date: 2024-06-19 10:30:25\n * @LastEditors: June 1601745371@qq.com\n * @LastEditTime: 2024-06-19 11:48:12\n * @FilePath: \\vue-fabric-editor\\packages\\core\\plugin\\ImageStroke.ts\n * @Description: 图像描边\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/PolygonModifyPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 84,
+          "end_line": 84,
+          "text": "// 求出在世界坐标系的位置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 86,
+          "end_line": 86,
+          "text": "// 物体坐标系下的位置"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/RulerPlugin.ts",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-07-04 23:45:49\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-04-10 17:33:54\n * @Description: 标尺插件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/GroupPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 26,
+          "end_line": 26,
+          "text": "// 拆分组"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 30,
+          "end_line": 30,
+          "text": "// 先获取当前选中的对象，然后打散"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 40,
+          "end_line": 40,
+          "text": "// 组合元素"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-20 13:21:10\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-04-10 23:26:13\n * @Description: 组合拆分组合插件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/MaterialPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 42,
+          "end_line": 42,
+          "text": "// 获取模板分类"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 54,
+          "end_line": 54,
+          "text": "// 分页获取模板列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 189,
+          "end_line": 189,
+          "text": "// 拼接查询条件参数"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-08-04 21:13:16\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-05-11 14:20:26\n * @Description: 素材插件\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 94,
+          "end_line": 97,
+          "text": "/**\n   * @description: 获取素材分类\n   * @return {Promise<any>}\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 110,
+          "end_line": 113,
+          "text": "/**\n   * @description: 获取素材列表\n   * @returns Promise<Array>\n   */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/CopyPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 30,
+          "end_line": 30,
+          "text": "// 多选对象复制"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 32,
+          "end_line": 32,
+          "text": "// 间距设置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 37,
+          "end_line": 37,
+          "text": "// 再次进行克隆，处理选择多个对象的情况"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 41,
+          "end_line": 41,
+          "text": "// 将克隆的画布重新赋值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 43,
+          "end_line": 43,
+          "text": "// 设置位置信息"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 54,
+          "end_line": 54,
+          "text": "// 解决不可选择问题"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 62,
+          "end_line": 62,
+          "text": "// 单个对象复制"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 64,
+          "end_line": 64,
+          "text": "// 间距设置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 71,
+          "end_line": 71,
+          "text": "// 设置位置信息"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 84,
+          "end_line": 84,
+          "text": "// 复制元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 95,
+          "end_line": 95,
+          "text": "// 快捷键扩展回调"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 100,
+          "end_line": 100,
+          "text": "// 清空剪切板"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 104,
+          "end_line": 104,
+          "text": "// 确保clone元素操作的执行晚于pasteListener"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 132,
+          "end_line": 132,
+          "text": "// 阻止默认粘贴行为"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 162,
+          "end_line": 162,
+          "text": "// 这是一个图片文件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 166,
+          "end_line": 166,
+          "text": "// 插入页面"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 169,
+          "end_line": 169,
+          "text": "// 创建图片对象"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 176,
+          "end_line": 176,
+          "text": "// 设置缩放"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 180,
+          "end_line": 180,
+          "text": "// 删除页面中的图片元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 185,
+          "end_line": 185,
+          "text": "// 文本数据"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 187,
+          "end_line": 187,
+          "text": "// 插入到文本框"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 189,
+          "end_line": 189,
+          "text": "// 如果是激活的文字把复制的内容插入到对应光标位置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 199,
+          "end_line": 199,
+          "text": "// 更新文本对象的文本"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 202,
+          "end_line": 202,
+          "text": "// 重新设置光标的位置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 206,
+          "end_line": 206,
+          "text": "// 重新渲染画布展示更新后的文本"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 222,
+          "end_line": 222,
+          "text": "// 复制浏览器外的元素时，清空暂存的画布内粘贴元素"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-20 12:38:37\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-07 11:25:05\n * @Description: 复制插件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/LayerPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 104,
+          "end_line": 104,
+          "text": "// return [{ text: '复制', hotkey: 'Ctrl+V', disabled: false, onclick: () => this.clone() }];"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-15 23:23:18\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-06 23:53:42\n * @Description: 图层调整插件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/DrawLinePlugin.ts",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-21 22:09:36\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-04-10 17:33:05\n * @Description: file content\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/MaskPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 47,
+          "end_line": 47,
+          "text": "// 如果有 则删除"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 72,
+          "end_line": 72,
+          "text": "// 返回workspace对象"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 85,
+          "end_line": 85,
+          "text": "// 比较hack的方法，判断为fabric内部的数据更新问题"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 132,
+          "end_line": 132,
+          "text": "// 适配模板和psd的loadjson，在加载完成后再入mask"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: MOmo\n * @Date: 2024-07-12 15:10:02\n * @LastEditors: MOmo\n * @LastEditTime: 2024-07-12 15:15:45\n * @Description: 画布蒙层插件\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 38,
+          "end_line": 41,
+          "text": "/**\n   * @desc 蒙版开关\n   * @param val Boolean false\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 57,
+          "end_line": 59,
+          "text": "/**\n   * @desc 获取蒙版开关\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 64,
+          "end_line": 67,
+          "text": "/**\n   * @desc 获取蒙版\n   * @returns Object\n   */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/MiddleMousePlugin.ts",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: George\n * @Date: 2024-10-29 11:11:11\n * @LastEditors: George\n * @LastEditTime: 2024-10-29 11:11:11\n * @Description: 鼠标中键点击事件插件\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 34,
+          "end_line": 36,
+          "text": "/**\n   * @desc 初始化鼠标中键监听事件\n   */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/WorkspacePlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 94,
+          "end_line": 94,
+          "text": "// 初始化背景"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 101,
+          "end_line": 101,
+          "text": "// 初始化画布"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 124,
+          "end_line": 124,
+          "text": "// 返回workspace对象"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 144,
+          "end_line": 144,
+          "text": "// 初始化监听器"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 159,
+          "end_line": 159,
+          "text": "// 重新设置workspace"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 181,
+          "end_line": 181,
+          "text": "// 超出画布不展示"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 196,
+          "end_line": 196,
+          "text": "// 放大"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 204,
+          "end_line": 204,
+          "text": "// 缩小"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 215,
+          "end_line": 215,
+          "text": "// 自动缩放"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 221,
+          "end_line": 221,
+          "text": "// 1:1 放大"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-27 12:26:41\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-12-24 13:13:06\n * @Description: 画布区域插件\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 129,
+          "end_line": 132,
+          "text": "/**\n   * 设置画布中心到指定对象中心点上\n   * @param {Object} obj 指定的对象\n   */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/DrawPolygonPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 25,
+          "end_line": 25,
+          "text": "// 最后一点和第一点的距离为<=delta即闭合"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/FontPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 51,
+          "end_line": 51,
+          "text": "// 返回暂存字体"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 96,
+          "end_line": 96,
+          "text": "// 获取字体数据 新增字体样式使用"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-04-21 23:51:01\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-07 21:53:36\n * @Description: 自定义字体\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/ControlsPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 39,
+          "end_line": 39,
+          "text": "// 中间横杠"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 66,
+          "end_line": 66,
+          "text": "// 中间横杠"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 108,
+          "end_line": 108,
+          "text": "// 顶点"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 122,
+          "end_line": 122,
+          "text": "// 四角图标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 153,
+          "end_line": 153,
+          "text": "// 删除"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 170,
+          "end_line": 170,
+          "text": "// 删除选中元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 182,
+          "end_line": 182,
+          "text": "// 删除图标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 195,
+          "end_line": 195,
+          "text": "// 旋转"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 208,
+          "end_line": 208,
+          "text": "// 旋转图标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 227,
+          "end_line": 227,
+          "text": "// 删除图标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 229,
+          "end_line": 229,
+          "text": "// 顶点图标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 231,
+          "end_line": 231,
+          "text": "// 中间横杠图标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 233,
+          "end_line": 233,
+          "text": "// 旋转图标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 236,
+          "end_line": 236,
+          "text": "// 选中样式"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 246,
+          "end_line": 246,
+          "text": "// textbox保持一致"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-13 23:00:43\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-16 14:59:25\n * @Description: 控制条插件\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 16,
+          "end_line": 19,
+          "text": "/**\n * 实际场景: 在进行某个对象缩放的时候，由于fabricjs默认精度使用的是toFixed(2)。\n * 此处为了缩放的精度更准确一些，因此将NUM_FRACTION_DIGITS默认值改为4，即toFixed(4).\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 154,
+          "end_line": 193,
+          "text": "/*function deleteControl(canvas: fabric.Canvas) {\n  const deleteIcon =\n    \"data:image/svg+xml,%3C%3Fxml version='1.0' encoding='utf-8'%3F%3E%3C!DOCTYPE svg PUBLIC '-//W3C//DTD SVG 1.1//EN' 'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'%3E%3Csvg version='1.1' id='Ebene_1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' x='0px' y='0px' width='595.275px' height='595.275px' viewBox='200 215 230 470' xml:space='preserve'%3E%3Ccircle style='fill:%23F44336;' cx='299.76' cy='439.067' r='218.516'/%3E%3Cg%3E%3Crect x='267.162' y='307.978' transform='matrix(0.7071 -0.7071 0.7071 0.7071 -222.6202 340.6915)' style='fill:white;' width='65.545' height='262.18'/%3E%3Crect x='266.988' y='308.153' transform='matrix(0.7071 0.7071 -0.7071 0.7071 398.3889 -83.3116)' style='fill:white;' width='65.544' height='262.179'/%3E%3C/g%3E%3C/svg%3E\";\n  const delImg = document.createElement('img');\n  delImg.src = deleteIcon;\n\n  function renderDelIcon(\n    ctx: CanvasRenderingContext2D,\n    left: number,\n    top: number,\n    styleOverride: any,\n    fabricObject: fabric.Object\n  ) {\n    drawImg(ctx, left, top, delImg, 24, 24, fabricObject.angle);\n  }\n\n  // 删除选中元素\n  function deleteObject(mouseEvent: MouseEvent, target: fabric.Transform) {\n    if (target.action === 'rotate') return true;\n    const activeObject = canvas.getActiveObjects();\n    if (activeObject) {\n      activeObject.map((item) => canvas.remove(item));\n      canvas.requestRenderAll();\n      canvas.discardActiveObject();\n    }\n    return true;\n  }\n\n  // 删除图标\n  fabric.Object.prototype.controls.deleteControl = new fabric.Control({\n    x: 0.5,\n    y: -0.5,\n    offsetY: -16,\n    offsetX: 16,\n    cursorStyle: 'pointer',\n    mouseUpHandler: deleteObject,\n    render: renderDelIcon,\n    // cornerSize: 24,\n  });\n}*/"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/WaterMarkPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 27,
+          "end_line": 27,
+          "text": "// lt 左上 lr 左上 rt 右上  rb 右下 full 平铺 后续可扩展其他功能"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 40,
+          "end_line": 40,
+          "text": "// 是否倾斜"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 41,
+          "end_line": 41,
+          "text": "// 可考虑自定义字体"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 42,
+          "end_line": 42,
+          "text": "// 可考虑自定义颜色"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 65,
+          "end_line": 65,
+          "text": "// 待优化"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 123,
+          "end_line": 123,
+          "text": "// 按逆时针30度算"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 176,
+          "end_line": 176,
+          "text": "// 更新handDrow 导入json时无法知道是否绘制"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: June\n * @Description: 水印插件\n * @Date: 2024-04-21 08:30:48\n * @LastEditors: June 1601745371@qq.com\n * @LastEditTime: 2024-05-23 17:56:45\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/CenterAlignPlugin.ts",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-15 22:49:42\n * @LastEditors: bigFace2019 599069310@qq.com\n * @LastEditTime: 2024-11-03 20:39:43\n * @Description: 居中对齐插件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/DringPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 47,
+          "end_line": 47,
+          "text": "// 拖拽模式;"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 52,
+          "end_line": 52,
+          "text": "// evt.button === 1 为鼠标中键的判断"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 108,
+          "end_line": 108,
+          "text": "// 快捷键扩展回调"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-05-19 08:31:34\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-04-10 17:33:11\n * @Description: 拖拽插件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/MoveHotKeyPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 17,
+          "end_line": 17,
+          "text": "// 快捷键扩展回调"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-20 12:52:09\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-04-10 17:32:31\n * @Description: 移动快捷键\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/BarCodePlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 20,
+          "end_line": 20,
+          "text": "// 条形码生成参数"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-06-06 14:12:24\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-07 21:24:56\n * @Description: 条形码生成工具\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/ControlsRotatePlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 10,
+          "end_line": 10,
+          "text": "// 定义旋转光标样式，根据转动角度设定光标旋转"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 22,
+          "end_line": 22,
+          "text": "// 添加旋转控制响应区域"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 33,
+          "end_line": 33,
+          "text": "// ↖左上"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 43,
+          "end_line": 43,
+          "text": "// ↗右上"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 53,
+          "end_line": 53,
+          "text": "// ↘右下"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 63,
+          "end_line": 63,
+          "text": "// ↙左下"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 65,
+          "end_line": 65,
+          "text": "// 渲染时，执行"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 77,
+          "end_line": 77,
+          "text": "// 旋转时，实时更新旋转控制图标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 97,
+          "end_line": 97,
+          "text": "// 设置四角旋转光标"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-13 23:07:04\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-04-10 17:32:56\n * @Description: 控制条插件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/GroupAlignPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 164,
+          "end_line": 164,
+          "text": "// width属性不准确，需要坐标换算"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 179,
+          "end_line": 179,
+          "text": "// 获取所有元素高度"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 190,
+          "end_line": 190,
+          "text": "// 获取平均间距"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 199,
+          "end_line": 199,
+          "text": "// 获取当前元素之前所有元素的高度"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 213,
+          "end_line": 213,
+          "text": "// 排序"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 216,
+          "end_line": 216,
+          "text": "// 平均间距计算"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 218,
+          "end_line": 218,
+          "text": "// 组原点高度"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 222,
+          "end_line": 222,
+          "text": "// 获取当前元素之前所有元素的高度"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 224,
+          "end_line": 224,
+          "text": "// 顶部距离 间距 * 索引 + 之前元素高度 - 原点高度"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 255,
+          "end_line": 255,
+          "text": "// width属性不准确，需要坐标换算"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 269,
+          "end_line": 269,
+          "text": "// 获取所有元素高度"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 277,
+          "end_line": 277,
+          "text": "// 获取平均间距"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 284,
+          "end_line": 284,
+          "text": "// 获取当前元素之前所有元素的高度"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 296,
+          "end_line": 296,
+          "text": "// 排序"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 299,
+          "end_line": 299,
+          "text": "// 平均间距计算"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 301,
+          "end_line": 301,
+          "text": "// 组原点高度"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 305,
+          "end_line": 305,
+          "text": "// 获取当前元素之前所有元素的高度"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 307,
+          "end_line": 307,
+          "text": "// 顶部距离 间距 * 索引 + 之前元素高度 - 原点高度"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-22 16:19:46\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-22 10:21:05\n * @Description: 组对齐插件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/LockPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 95,
+          "end_line": 95,
+          "text": "// 鼠标框选不能多选锁定元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 117,
+          "end_line": 117,
+          "text": "// shift+左键点选不能多选锁定元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 184,
+          "end_line": 184,
+          "text": "// 修改默认属性"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 200,
+          "end_line": 200,
+          "text": "// 修改默认属性"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-07-04 14:27:05\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-22 10:11:29\n * @Description: 锁定文件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/PsdPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 36,
+          "end_line": 36,
+          "text": "// 解析PSD文件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 40,
+          "end_line": 40,
+          "text": "// 加载json"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-05-27 16:09:29\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-08 18:31:24\n * @Description: PSD插件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/GroupTextEditorPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 22,
+          "end_line": 22,
+          "text": "// 组内文本输入"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 26,
+          "end_line": 26,
+          "text": "// 重置选中controls"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 48,
+          "end_line": 48,
+          "text": "// 由于组内的元素，双击以后会导致controls偏移，因此隐藏他"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 62,
+          "end_line": 62,
+          "text": "// 获取点击区域内的组内文字元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 80,
+          "end_line": 80,
+          "text": "// 通过组合重新组装来编辑文字，可能会耗性能。"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 121,
+          "end_line": 121,
+          "text": "// 进入编辑模式时触发"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 141,
+          "end_line": 141,
+          "text": "// 绑定编辑取消事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 150,
+          "end_line": 150,
+          "text": "// 删除元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 153,
+          "end_line": 153,
+          "text": "// 生成新组"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 162,
+          "end_line": 162,
+          "text": "// 绑定取消事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 166,
+          "end_line": 166,
+          "text": "// 拆分组合并返回ID"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-22 16:11:40\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-25 16:49:18\n * @Description: 组内文字编辑\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/QrCodePlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 21,
+          "end_line": 21,
+          "text": "// 二维码生成参数"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 97,
+          "end_line": 97,
+          "text": "// 点"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 102,
+          "end_line": 102,
+          "text": "// 三个角"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 107,
+          "end_line": 107,
+          "text": "// 圆点选项"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 112,
+          "end_line": 112,
+          "text": "// 背景"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-06-06 19:58:26\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-22 10:26:59\n * @Description: 二维码生成工具\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/AlignGuidLinePlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 116,
+          "end_line": 116,
+          "text": "//到达位置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 117,
+          "end_line": 117,
+          "text": "//左"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 118,
+          "end_line": 118,
+          "text": "//上"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 120,
+          "end_line": 120,
+          "text": "//距离"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 121,
+          "end_line": 121,
+          "text": "//左距离"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 122,
+          "end_line": 122,
+          "text": "//上距离"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 132,
+          "end_line": 132,
+          "text": "// 排除辅助线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 148,
+          "end_line": 148,
+          "text": "//水平中心线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 171,
+          "end_line": 171,
+          "text": "//垂直中心线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 193,
+          "end_line": 193,
+          "text": "//左边线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 217,
+          "end_line": 217,
+          "text": "//右边线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 240,
+          "end_line": 240,
+          "text": "//上边线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 263,
+          "end_line": 263,
+          "text": "//底边线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 286,
+          "end_line": 286,
+          "text": "//左边线和右边线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 309,
+          "end_line": 309,
+          "text": "//右边线和左边线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 332,
+          "end_line": 332,
+          "text": "//上边线和下边线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 354,
+          "end_line": 354,
+          "text": "//下边线和上变线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 387,
+          "end_line": 387,
+          "text": "// fix 保存图片时报错"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 423,
+          "end_line": 423,
+          "text": "// 排除辅助线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 439,
+          "end_line": 439,
+          "text": "//水平中心线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 457,
+          "end_line": 457,
+          "text": "//左边线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 498,
+          "end_line": 498,
+          "text": "//右边线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 532,
+          "end_line": 532,
+          "text": "//垂直中心线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 622,
+          "end_line": 622,
+          "text": "//左边线和右边线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 652,
+          "end_line": 652,
+          "text": "//右边线和左边线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 691,
+          "end_line": 691,
+          "text": "//上边线和下边线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 721,
+          "end_line": 721,
+          "text": "//下边线和上变线"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-05-21 08:55:25\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-04-10 17:32:48\n * @Description: 辅助线功能\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/PathTextPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 44,
+          "end_line": 44,
+          "text": "// 路径文字元素禁止在画布上直接编辑"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/DeleteHotKeyPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 25,
+          "end_line": 25,
+          "text": "// 快捷键扩展回调"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-20 12:57:35\n * @LastEditors: bigFace2019 599069310@qq.com\n * @LastEditTime: 2024-11-03 20:38:33\n * @Description: 删除快捷键\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/HistoryPlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 20,
+          "end_line": 20,
+          "text": "// 历史记录相关属性"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 34,
+          "end_line": 34,
+          "text": "// 监听对象变更事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 41,
+          "end_line": 41,
+          "text": "// 绑定事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 46,
+          "end_line": 46,
+          "text": "// 初始化状态"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 49,
+          "end_line": 49,
+          "text": "// 更新历史记录状态"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 54,
+          "end_line": 54,
+          "text": "// 页面离开提示"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 63,
+          "end_line": 63,
+          "text": "// 获取当前状态"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 68,
+          "end_line": 68,
+          "text": "// 保存状态"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 72,
+          "end_line": 72,
+          "text": "// 清除当前索引后的记录"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 76,
+          "end_line": 76,
+          "text": "// 维护最大长度"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 85,
+          "end_line": 85,
+          "text": "// 加载状态"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 90,
+          "end_line": 90,
+          "text": "// 处理 workspace 的特殊情况"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 106,
+          "end_line": 106,
+          "text": "// 获取历史记录状态"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 114,
+          "end_line": 114,
+          "text": "// 清空历史记录"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 121,
+          "end_line": 121,
+          "text": "// 公开方法"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 172,
+          "end_line": 172,
+          "text": "// 只保留当前状态作为第一条记录"
+        },
+        {
+          "type": "block_c",
+          "start_line": 2,
+          "end_line": 8,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-06-20 13:06:31\n * @LastEditors: 秦少卫\n * @LastEditTime: 2025-01-06 17:22:47\n * @Description: 历史记录插件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/AddBaseTypePlugin.ts",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-07-06 12:34:00\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-06 17:11:03\n * @Description: 基础元素类型添加\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/plugin/ResizePlugin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 21,
+          "end_line": 21,
+          "text": "// 最小画布尺寸"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 23,
+          "end_line": 23,
+          "text": "// 控制条"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 25,
+          "end_line": 25,
+          "text": "// 宽"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 26,
+          "end_line": 26,
+          "text": "// 高"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 27,
+          "end_line": 27,
+          "text": "// 离画布边缘的距离"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 54,
+          "end_line": 54,
+          "text": "// 初始化监听器"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 64,
+          "end_line": 64,
+          "text": "// 渲染控制条具体位置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 75,
+          "end_line": 75,
+          "text": "// 左控制条"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 79,
+          "end_line": 79,
+          "text": "// 右控制条"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 83,
+          "end_line": 83,
+          "text": "// 上控制条"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 87,
+          "end_line": 87,
+          "text": "// 下控制条"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 91,
+          "end_line": 91,
+          "text": "// 监听"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 98,
+          "end_line": 98,
+          "text": "// 获取或创建控制条"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 114,
+          "end_line": 114,
+          "text": "// 监听拖拽相关事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 146,
+          "end_line": 146,
+          "text": "// 拖拽更新控制条及画布"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 217,
+          "end_line": 217,
+          "text": "// 事件句柄缓存"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 223,
+          "end_line": 223,
+          "text": "// 监听画布渲染"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 228,
+          "end_line": 228,
+          "text": "// 返回workspace对象"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: wuchenguang1998\n * @Date: 2024-06-17 21:00:00\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-30 20:01:36\n * @Description: 画布resize拖拽插件\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/ruler/ruler.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 98,
+          "end_line": 98,
+          "text": "// 避免多次渲染"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 117,
+          "end_line": 117,
+          "text": "// 合并默认配置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 144,
+          "end_line": 144,
+          "text": "// 销毁"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 182,
+          "end_line": 182,
+          "text": "// 绑定事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 190,
+          "end_line": 190,
+          "text": "// 显示辅助线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 193,
+          "end_line": 193,
+          "text": "// 绘制一次"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 201,
+          "end_line": 201,
+          "text": "// 解除事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 209,
+          "end_line": 209,
+          "text": "// 隐藏辅助线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 222,
+          "end_line": 222,
+          "text": "// 绘制尺子"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 235,
+          "end_line": 235,
+          "text": "// 绘制左上角的遮罩"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 277,
+          "end_line": 277,
+          "text": "// 标尺背景"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 288,
+          "end_line": 288,
+          "text": "// 颜色"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 290,
+          "end_line": 290,
+          "text": "// 标尺文字显示"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 310,
+          "end_line": 310,
+          "text": "// 标尺刻度线显示"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 326,
+          "end_line": 326,
+          "text": "// 标尺蓝色遮罩"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 330,
+          "end_line": 330,
+          "text": "// 跳过指定矩形"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 335,
+          "end_line": 335,
+          "text": "// 获取数字的值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 344,
+          "end_line": 344,
+          "text": "// 背景遮罩"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 364,
+          "end_line": 364,
+          "text": "// 颜色"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 367,
+          "end_line": 367,
+          "text": "// 高亮遮罩"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 377,
+          "end_line": 377,
+          "text": "// 两边的数字"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 403,
+          "end_line": 403,
+          "text": "// 两边的线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 451,
+          "end_line": 451,
+          "text": "// 如果是分组单独计算坐标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 462,
+          "end_line": 462,
+          "text": "// 计算矩形坐标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 525,
+          "end_line": 525,
+          "text": "// 备份属性"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 581,
+          "end_line": 581,
+          "text": "// 鼠标从里面出去"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 583,
+          "end_line": 583,
+          "text": "// 更改鼠标指针"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 593,
+          "end_line": 593,
+          "text": "// 鼠标从外边进入 或 在另一侧标尺"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 595,
+          "end_line": 595,
+          "text": "// 更改鼠标指针"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 605,
+          "end_line": 605,
+          "text": "// 还原属性"
+        },
+        {
+          "type": "block_c",
+          "start_line": 8,
+          "end_line": 10,
+          "text": "/**\n * 配置\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 17,
+          "end_line": 20,
+          "text": "/**\n   * 标尺宽高\n   * @default 20\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 23,
+          "end_line": 26,
+          "text": "/**\n   * 字体大小\n   * @default 10\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 29,
+          "end_line": 32,
+          "text": "/**\n   * 是否开启标尺\n   * @default false\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 35,
+          "end_line": 37,
+          "text": "/**\n   * 背景颜色\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 40,
+          "end_line": 42,
+          "text": "/**\n   * 文字颜色\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 45,
+          "end_line": 47,
+          "text": "/**\n   * 边框颜色\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 50,
+          "end_line": 52,
+          "text": "/**\n   * 高亮颜色\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 65,
+          "end_line": 67,
+          "text": "/**\n   * 配置\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 70,
+          "end_line": 72,
+          "text": "/**\n   * 标尺起始点\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 77,
+          "end_line": 79,
+          "text": "/**\n   * 选取对象矩形坐标\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 87,
+          "end_line": 89,
+          "text": "/**\n   * 事件句柄缓存\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 149,
+          "end_line": 151,
+          "text": "/**\n   * 移除全部辅助线\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 156,
+          "end_line": 158,
+          "text": "/**\n   * 显示全部辅助线\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 166,
+          "end_line": 168,
+          "text": "/**\n   * 隐藏全部辅助线\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 176,
+          "end_line": 178,
+          "text": "/**\n   * 启用\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 197,
+          "end_line": 199,
+          "text": "/**\n   * 禁用\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 215,
+          "end_line": 217,
+          "text": "/**\n   * 绘制\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 254,
+          "end_line": 256,
+          "text": "/**\n   * 获取画板尺寸\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 432,
+          "end_line": 434,
+          "text": "/**\n   * 计算起始点\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 485,
+          "end_line": 487,
+          "text": "/**\n   * 清除起始点和矩形坐标\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 493,
+          "end_line": 497,
+          "text": "/**\n    判断鼠标是否在标尺上\n   * @param point \n   * @returns \"vertical\" | \"horizontal\" | false\n   */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/ruler/guideline.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 18,
+          "end_line": 18,
+          "text": "// 填充，让辅助线选择范围更大，方便选中"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 25,
+          "end_line": 25,
+          "text": "// 指针"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 27,
+          "end_line": 27,
+          "text": "// 设置新的点"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 31,
+          "end_line": 31,
+          "text": "// 锁定移动"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 33,
+          "end_line": 33,
+          "text": "// 调用父类初始化"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 36,
+          "end_line": 36,
+          "text": "// 绑定事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 39,
+          "end_line": 39,
+          "text": "// 设置selectable:false后激活对象才能进行移动"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 58,
+          "end_line": 58,
+          "text": "// 移动到标尺上，移除辅助线"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 60,
+          "end_line": 60,
+          "text": "// console.log('移除辅助线', this);"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/ruler/utils.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 30,
+          "end_line": 30,
+          "text": "// 先按照 axis 的大小排序"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 37,
+          "end_line": 37,
+          "text": "// 当前线段和下一个线段相交，合并宽度"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 42,
+          "end_line": 42,
+          "text": "// 当前线段和下一个线段不相交，将当前线段加入结果数组中，并更新当前线段为下一个线段"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 47,
+          "end_line": 47,
+          "text": "// 加入数组"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 140,
+          "end_line": 140,
+          "text": "// 创建一个线性渐变对象"
+        },
+        {
+          "type": "block_c",
+          "start_line": 4,
+          "end_line": 8,
+          "text": "/**\n * 计算尺子间距\n * @param zoom 缩放比例\n * @returns 返回计算出的尺子间距\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 21,
+          "end_line": 26,
+          "text": "/**\n * 线段合并\n * @param rect Rect数组\n * @param isHorizontal\n * @returns 合并后的Rect数组\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/ruler/index.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "// 辅助线移动到画板外删除"
+        },
+        {
+          "type": "block_c",
+          "start_line": 14,
+          "end_line": 16,
+          "text": "/**\n   * 获取workspace\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 21,
+          "end_line": 26,
+          "text": "/**\n   * 判断target是否在object矩形外\n   * @param object\n   * @param target\n   * @returns\n   */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/objects/CustomRect.js",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: wuchenguang1998\n * @Date: 2024-07-28 22:00:00\n * @LastEditors: wuchenguang1998\n * @LastEditTime: 2024-07-28 23:00:00\n * @Description: 矩形元素，圆角属性适配元素放缩影响\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/objects/CustomTextbox.js",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 3,
+          "text": "/*\n * 文本框，修改两端对齐逻辑\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/objects/ThinTailArrow.js",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 23,
+          "end_line": 23,
+          "text": "// 乘或除对应的scaleX(Y)，抵消元素放缩造成的影响，使箭头不会变形"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 28,
+          "end_line": 28,
+          "text": "// 箭头方位角"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 31,
+          "end_line": 31,
+          "text": "// 箭头总长(最小长度是20)"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 34,
+          "end_line": 34,
+          "text": "// 绘制箭头"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: wuchenguang1998\n * @Date: 2024-05-10 10:46:10\n * @LastEditors: wuchenguang1998\n * @LastEditTime: 2024-05-10 22:08:51\n * @Description: 细尾箭头，支持控制条拖拽不变形\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/objects/Arrow.js",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 24,
+          "end_line": 24,
+          "text": "// 乘或除对应的scaleX(Y)，抵消元素放缩造成的影响，使箭头不会变形"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2023-01-07 01:15:50\n * @LastEditors: 秦少卫\n * @LastEditTime: 2023-02-08 00:08:40\n * @Description: 箭头元素\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/interface/Editor.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 3,
+          "end_line": 3,
+          "text": "// IEditor类型包含插件实例，Editor不包含插件实例"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 7,
+          "end_line": 7,
+          "text": "// 生命周期事件类型"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 15,
+          "end_line": 15,
+          "text": "// 插件实例"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 39,
+          "end_line": 39,
+          "text": "// 插件class"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/utils/psd.js",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "// 入口文件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 15,
+          "end_line": 15,
+          "text": "// 初始化"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 18,
+          "end_line": 18,
+          "text": "// 设置背景"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 23,
+          "end_line": 23,
+          "text": "// 拍平"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 26,
+          "end_line": 26,
+          "text": "// 转换"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 30,
+          "end_line": 30,
+          "text": "// 输出文件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 44,
+          "end_line": 44,
+          "text": "// 公共属性映射"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 56,
+          "end_line": 56,
+          "text": "// 类型映射"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 63,
+          "end_line": 63,
+          "text": "// 图片遮罩"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 115,
+          "end_line": 115,
+          "text": "// 初始化"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 131,
+          "end_line": 131,
+          "text": "// 直接转换"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 416,
+          "end_line": 416,
+          "text": "// 递归遍历子节点"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 418,
+          "end_line": 418,
+          "text": "// 将当前节点添加到结果数组中"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-06-08 18:14:43\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-08 18:51:03\n * @Description: PSD转换为fabric.js\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/utils/fabric-history.js",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 69,
+          "end_line": 69,
+          "text": "// 需要两次操作的标记，为true时表示当前操作记录为最新记录，需要撤销两步，因为最顶层的是当前的最新记录，undo一次后后置为false"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 71,
+          "end_line": 71,
+          "text": "// 正在读取历史记录的标记，为 true 时不允许 undo/redo"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 91,
+          "end_line": 91,
+          "text": "// 当前操作记录非最新记录，更新记录前需要校正历史索引，不然会丢失一个记录（undo时撤销了两次记录）。理论上不会超出历史记录上限，不过还是加了限制"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 96,
+          "end_line": 96,
+          "text": "// 每次的最新操作都要清空历史索引之后的记录，防止redo旧记录，不然可能会redo之前某个阶段的操作记录"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 98,
+          "end_line": 98,
+          "text": "// 最多保存 historyMaxLength 条记录"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 120,
+          "end_line": 120,
+          "text": "// 当前操作记录为最新记录，需要撤销两步，因为最顶层的是当前的最新记录"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 144,
+          "end_line": 144,
+          "text": "// 当前操作记录不是最新记录（被撤销过），需要恢复两步，抵消最初撤销时撤销两步的操作"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 157,
+          "end_line": 157,
+          "text": "// loadFromJSON 是异步操作，所以通过 isLoadingHistory = true 表示历史读取中，不可 undo/redo，"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 158,
+          "end_line": 158,
+          "text": "// 不然当页面复杂且快速 undo/redo 多次后，可能会在之前的历史上 redo/undo"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 163,
+          "end_line": 163,
+          "text": "// 需要把历史记录中的 workspace 的 evented 属性设置为 false，否则会导致历史记录恢复后，鼠标悬浮 workspace 出现可操作的样式"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 198,
+          "end_line": 198,
+          "text": "// 如果在做一些操作之后，需要撤销上一步的操作并刷新历史记录（想在监听modified事件后做些额外的操作并记录操作后的历史），可以调用这个方法"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-07-09 13:46:14\n * @LastEditors: George GeorgeSmith163@163.com\n * @LastEditTime: 2024-10-14 16:16:16\n * @Description: file content\n */"
+        }
+      ]
+    },
+    {
+      "file": "packages/core/utils/utils.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 48,
+          "end_line": 48,
+          "text": "// 插入页面"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2022-09-05 22:21:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-22 10:24:53\n * @Description: 工具文件\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 11,
+          "end_line": 15,
+          "text": "/**\n * @description: 图片文件转字符串\n * @param {Blob|File} file 文件\n * @return {String}\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 20,
+          "end_line": 24,
+          "text": "/**\n * @description: 选择文件\n * @param {Object} options accept = '', capture = '', multiple = false\n * @return {Promise}\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 39,
+          "end_line": 43,
+          "text": "/**\n * @description: 创建图片元素\n * @param {String} str 图片地址或者base64图片\n * @return {Promise} element 图片元素\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 110,
+          "end_line": 112,
+          "text": "/**\n * 类型工具\n */"
+        }
+      ]
+    },
+    {
+      "file": "typings/extends.d.ts",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 51,
+          "end_line": 53,
+          "text": "/**\n     * 标识\n     */"
+        }
+      ]
+    },
+    {
+      "file": "tools/replace_comments_from_map.py",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 10,
+          "end_line": 10,
+          "text": "// 原文\",\"translated\":\"// Translation\"}, ...]"
+        }
+      ]
+    },
+    {
+      "file": ".github/pull_request_template.md",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "//zhuanlan.zhihu.com/p/467670042)。"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 1,
+          "end_line": 1,
+          "text": "## 贡献者你好"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 4,
+          "end_line": 5,
+          "text": "### 原则"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 8,
+          "end_line": 9,
+          "text": "### 确保你的代码与主仓库没有冲突"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 12,
+          "end_line": 13,
+          "text": "### 确保你的代码能正常打包构建"
+        },
+        {
+          "type": "line_hash",
+          "start_line": 18,
+          "end_line": 19,
+          "text": "### 告知项目维护者本次修改的功能"
+        }
+      ]
+    },
+    {
+      "file": "src/main.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 8,
+          "end_line": 8,
+          "text": "// 自定义字体文件"
+        }
+      ]
+    },
+    {
+      "file": "src/views/template/index.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 93,
+          "end_line": 93,
+          "text": "// 路由"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 95,
+          "end_line": 95,
+          "text": "// 顶部组件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 103,
+          "end_line": 103,
+          "text": "// 分类列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 105,
+          "end_line": 105,
+          "text": "// 备案年份"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 118,
+          "end_line": 118,
+          "text": "// 模板列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 176,
+          "end_line": 176,
+          "text": "// 点击事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 208,
+          "end_line": 208,
+          "text": "// 搜索弹框"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 230,
+          "end_line": 230,
+          "text": "// 流布局"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 249,
+          "end_line": 249,
+          "text": "// 分页"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-17 15:30:21\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-13 17:21:09\n * @Description: file content\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- 头部区域 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 15,
+          "end_line": 15,
+          "text": "<!-- 导入 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 26,
+          "end_line": 26,
+          "text": "<!-- 预览 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 53,
+          "end_line": 53,
+          "text": "<!-- grid布局 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/views/template/index.module.less",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 6,
+          "end_line": 6,
+          "text": "// 属性面板样式"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 90,
+          "end_line": 90,
+          "text": "// 标尺与网格背景"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 104,
+          "end_line": 104,
+          "text": "// dom.style.setProperty('--offsetX', `${point.x + e.clientX}px`) 通过修改 偏移量 可实现跟随鼠标效果 --size 则为间距"
+        }
+      ]
+    },
+    {
+      "file": "src/views/template/components/banner.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-06-12 16:48:10\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:05:39\n * @Description: 幻灯片\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/views/home/index.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 38,
+          "end_line": 38,
+          "text": "// 功能组件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 80,
+          "end_line": 80,
+          "text": "// 创建编辑器"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 90,
+          "end_line": 90,
+          "text": "// 初始化fabric"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 92,
+          "end_line": 92,
+          "text": "// 启用右键，button的数字为3"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 93,
+          "end_line": 93,
+          "text": "// 禁止默认右键菜单"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 94,
+          "end_line": 94,
+          "text": "// 超出clipPath后仍然展示控制条"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 95,
+          "end_line": 95,
+          "text": "// imageSmoothingEnabled: false, // 解决文字导出后不清晰问题"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 96,
+          "end_line": 96,
+          "text": "// 当选择画布中的对象时，让对象不在顶层。"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 99,
+          "end_line": 99,
+          "text": "// 初始化编辑器"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 141,
+          "end_line": 141,
+          "text": "// 默认打开标尺"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 154,
+          "end_line": 154,
+          "text": "// 使标尺开关组件失焦，避免响应键盘的空格事件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 188,
+          "end_line": 188,
+          "text": "// 画布内阴影"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 212,
+          "end_line": 212,
+          "text": "// 标尺"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 217,
+          "end_line": 217,
+          "text": "// 网格背景"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-17 15:30:21\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-11-18 10:30:30\n * @Description: file content\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- 头部区域 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 14,
+          "end_line": 14,
+          "text": "<!-- 左侧区域 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 16,
+          "end_line": 16,
+          "text": "<!-- 画布区域 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/views/home/index.module.less",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 18,
+          "end_line": 18,
+          "text": "// 属性面板样式"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 102,
+          "end_line": 102,
+          "text": "// 标尺与网格背景"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 116,
+          "end_line": 116,
+          "text": "// dom.style.setProperty('--offsetX', `${point.x + e.clientX}px`) 通过修改 偏移量 可实现跟随鼠标效果 --size 则为间距"
+        }
+      ]
+    },
+    {
+      "file": "src/views/home/components/top/index.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 25,
+          "end_line": 25,
+          "text": "//pro.kuaitu.cc/\" target=\"_blank\" alt=\"商业版\">"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 42,
+          "end_line": 42,
+          "text": "// 导入元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 46,
+          "end_line": 46,
+          "text": "// 顶部组件"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 7,
+          "end_line": 7,
+          "text": "<!-- 导入 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 16,
+          "end_line": 16,
+          "text": "<!-- 标尺开关 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 28,
+          "end_line": 28,
+          "text": "<!-- 管理员模式 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 30,
+          "end_line": 30,
+          "text": "<!-- 预览 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/views/home/components/left/index.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 2,
+          "end_line": 2,
+          "text": "// 左侧组件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 10,
+          "end_line": 10,
+          "text": "// 路由"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 19,
+          "end_line": 19,
+          "text": "// 左侧菜单渲染"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 30,
+          "end_line": 30,
+          "text": "// fix: 修复vue-i18n function \"t\" not reactive inside ref object"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 34,
+          "end_line": 34,
+          "text": "//模板"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 40,
+          "end_line": 40,
+          "text": "//基础元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 46,
+          "end_line": 46,
+          "text": "//字体样式"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 52,
+          "end_line": 52,
+          "text": "// 图片元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 58,
+          "end_line": 58,
+          "text": "// 图层"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 64,
+          "end_line": 64,
+          "text": "// 用户素材"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 70,
+          "end_line": 70,
+          "text": "// 隐藏工具条"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 74,
+          "end_line": 74,
+          "text": "// 展示工具条"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 81,
+          "end_line": 81,
+          "text": "// 有ID时，打开作品面板"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 115,
+          "end_line": 115,
+          "text": "// 左侧容器"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 149,
+          "end_line": 149,
+          "text": "// 关闭按钮"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 91,
+          "end_line": 91,
+          "text": "<!-- 左侧菜单 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 98,
+          "end_line": 98,
+          "text": "<!-- 左侧组件 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 106,
+          "end_line": 106,
+          "text": "<!-- 关闭按钮 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/views/home/components/right/index.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 18,
+          "end_line": 18,
+          "text": "// 右侧组件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 40,
+          "end_line": 40,
+          "text": "// 属性面板开关"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 134,
+          "end_line": 134,
+          "text": "// 右侧容器"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 143,
+          "end_line": 143,
+          "text": "// 属性面板样式"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 160,
+          "end_line": 160,
+          "text": "// 关闭按钮"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 47,
+          "end_line": 47,
+          "text": "<!-- 属性区域 380-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 50,
+          "end_line": 50,
+          "text": "<!-- 未选择元素时 展示背景设置 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 56,
+          "end_line": 56,
+          "text": "<!-- 多选时展示 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 58,
+          "end_line": 58,
+          "text": "<!-- 分组 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 61,
+          "end_line": 61,
+          "text": "<!-- 组对齐方式 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 63,
+          "end_line": 63,
+          "text": "<!-- 居中对齐 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 68,
+          "end_line": 68,
+          "text": "<!-- <h3>快捷操作</h3> -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 69,
+          "end_line": 69,
+          "text": "<!-- 分组 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 83,
+          "end_line": 83,
+          "text": "<!-- 居中对齐 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 85,
+          "end_line": 85,
+          "text": "<!-- 替换图片 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 87,
+          "end_line": 87,
+          "text": "<!-- 裁剪 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 89,
+          "end_line": 89,
+          "text": "<!-- 图片裁切 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 91,
+          "end_line": 91,
+          "text": "<!-- 翻转 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 93,
+          "end_line": 93,
+          "text": "<!-- 条形码属性 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 95,
+          "end_line": 95,
+          "text": "<!-- 二维码 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 97,
+          "end_line": 97,
+          "text": "<!-- 图片滤镜 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 99,
+          "end_line": 99,
+          "text": "<!-- 图片描边 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 101,
+          "end_line": 101,
+          "text": "<!-- 颜色 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 103,
+          "end_line": 103,
+          "text": "<!-- 字体属性 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 105,
+          "end_line": 105,
+          "text": "<!-- 字体小数点 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 107,
+          "end_line": 107,
+          "text": "<!-- 文字内容  -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 109,
+          "end_line": 109,
+          "text": "<!-- 位置信息 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 111,
+          "end_line": 111,
+          "text": "<!-- 阴影 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 113,
+          "end_line": 113,
+          "text": "<!-- 边框 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 115,
+          "end_line": 115,
+          "text": "<!-- 圆角 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 117,
+          "end_line": 117,
+          "text": "<!-- 关联数据 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 120,
+          "end_line": 120,
+          "text": "<!-- 新增字体样式使用 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 126,
+          "end_line": 126,
+          "text": "<!-- 右侧关闭按钮 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/api/admin.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 32,
+          "end_line": 32,
+          "text": "// 新增模板"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 36,
+          "end_line": 36,
+          "text": "// 更新模板"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 40,
+          "end_line": 40,
+          "text": "// 上传图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 43,
+          "end_line": 43,
+          "text": "// 更新图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 46,
+          "end_line": 46,
+          "text": "// 获取详情"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-06-09 13:04:51\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-09 15:00:49\n * @Description: 管理员API\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/api/user.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 28,
+          "end_line": 28,
+          "text": "// 详情"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 31,
+          "end_line": 31,
+          "text": "// 登录"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 34,
+          "end_line": 34,
+          "text": "// 注册"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 37,
+          "end_line": 37,
+          "text": "// 登出"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 40,
+          "end_line": 40,
+          "text": "// 自动登录"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 43,
+          "end_line": 43,
+          "text": "// 设置token"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 46,
+          "end_line": 46,
+          "text": "// 获取个人素材列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 49,
+          "end_line": 49,
+          "text": "// 上传素材"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 52,
+          "end_line": 52,
+          "text": "// 创建素材"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 55,
+          "end_line": 55,
+          "text": "// 删除素材"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 58,
+          "end_line": 58,
+          "text": "// 创建模板"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 61,
+          "end_line": 61,
+          "text": "// 删除素材"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 64,
+          "end_line": 64,
+          "text": "// 更新素材"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 67,
+          "end_line": 67,
+          "text": "// 查询素材列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 70,
+          "end_line": 70,
+          "text": "// 查询素材列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 73,
+          "end_line": 73,
+          "text": "// 获取用户树菜单"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 76,
+          "end_line": 76,
+          "text": "// 获取菜单树"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 82,
+          "end_line": 82,
+          "text": "// 获取用户树菜单"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-04-24 14:07:06\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-14 16:17:41\n * @Description: 用户接口登录\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/api/material.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 18,
+          "end_line": 18,
+          "text": "// web详情"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 21,
+          "end_line": 21,
+          "text": "// 获取素材分类"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 24,
+          "end_line": 24,
+          "text": "// 获取素材列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 27,
+          "end_line": 27,
+          "text": "// 获取根据分类获取素材"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 31,
+          "end_line": 31,
+          "text": "// 获取字体分类分类"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 34,
+          "end_line": 34,
+          "text": "// 获取字体素材离别奥列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 37,
+          "end_line": 37,
+          "text": "// 获取根据分类获取字体样式列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 41,
+          "end_line": 41,
+          "text": "// 获取字体分类分类"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 43,
+          "end_line": 43,
+          "text": "// 获取模板列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 46,
+          "end_line": 46,
+          "text": "// 获取banner"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 49,
+          "end_line": 49,
+          "text": "// 新版 API---------------------"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 50,
+          "end_line": 50,
+          "text": "// 获取模板列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 52,
+          "end_line": 52,
+          "text": "// 获取模板动态参数"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 54,
+          "end_line": 54,
+          "text": "// 获取模板渲染后的数据"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 56,
+          "end_line": 56,
+          "text": "// 素材接口"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 58,
+          "end_line": 58,
+          "text": "// 素材分类"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 60,
+          "end_line": 60,
+          "text": "// 获取模板类型"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 62,
+          "end_line": 62,
+          "text": "// 获取模板列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 64,
+          "end_line": 64,
+          "text": "// 获取组合元素分类"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 66,
+          "end_line": 66,
+          "text": "// 获取组合元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 68,
+          "end_line": 68,
+          "text": "// 获取字体列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 70,
+          "end_line": 70,
+          "text": "// 获取边框列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 72,
+          "end_line": 72,
+          "text": "// 获取画布大小"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 74,
+          "end_line": 74,
+          "text": "// banner接口"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-04-24 14:07:06\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:06:16\n * @Description: 用户接口登录\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/api/apiClass.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 31,
+          "end_line": 31,
+          "text": "// id、url、图片 Format 属性新增"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 75,
+          "end_line": 75,
+          "text": "// 统一处理请求数据"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 84,
+          "end_line": 84,
+          "text": "// 统一处理返回数据"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 104,
+          "end_line": 104,
+          "text": "// 查询详情"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 108,
+          "end_line": 108,
+          "text": "// 添加"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 112,
+          "end_line": 112,
+          "text": "// 删除"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 116,
+          "end_line": 116,
+          "text": "// 查找"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 126,
+          "end_line": 126,
+          "text": "// 更新"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-10-07 17:00:17\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:00:59\n * @Description: api接口格式化工具\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/assets/fonts/font.js",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2022-09-05 22:54:14\n * @LastEditors: 秦少卫\n * @LastEditTime: 2022-09-05 22:59:30\n * @Description: 字体文件列表\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/config/constants/filter.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 1,
+          "end_line": 1,
+          "text": "// UI类型"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 8,
+          "end_line": 8,
+          "text": "// 有参数滤镜"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 155,
+          "end_line": 155,
+          "text": "// 组合式参数滤镜"
+        }
+      ]
+    },
+    {
+      "file": "src/config/constants/app.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 1,
+          "end_line": 1,
+          "text": "// 多语言key"
+        }
+      ]
+    },
+    {
+      "file": "src/hooks/useSelectListen.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 26,
+          "end_line": 26,
+          "text": "// 选择id"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 27,
+          "end_line": 27,
+          "text": "// 选择id"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 8,
+          "text": "/*\n * @Descripttion: useSelectListen\n * @version:\n * @Author: wuchenguang1998\n * @Date: 2024-05-04 14:36:49\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-06 12:15:19\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/hooks/pageList.js",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 13,
+          "end_line": 13,
+          "text": "// 分类API"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 16,
+          "end_line": 16,
+          "text": "// 分页API"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 88,
+          "end_line": 88,
+          "text": "// 关键词"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 90,
+          "end_line": 90,
+          "text": "// 分类"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 98,
+          "end_line": 98,
+          "text": "// 素材列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 108,
+          "end_line": 108,
+          "text": "// 是否到达底部"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 112,
+          "end_line": 112,
+          "text": "// 获取分类列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 186,
+          "end_line": 186,
+          "text": "// 滚动"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-05-17 11:00:14\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-09 17:02:23\n * @Description: 分页通用\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/hooks/useMaterial.js",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 22,
+          "end_line": 22,
+          "text": "// 创建模板"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 28,
+          "end_line": 28,
+          "text": "// 上传图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 54,
+          "end_line": 54,
+          "text": "// 上传图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 67,
+          "end_line": 67,
+          "text": "// 获取画布数据"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 78,
+          "end_line": 78,
+          "text": "// 画布转图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 107,
+          "end_line": 107,
+          "text": "// 上传图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 112,
+          "end_line": 112,
+          "text": "// 更新路由"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 117,
+          "end_line": 117,
+          "text": "// 获取详情"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 123,
+          "end_line": 123,
+          "text": "// 更新详情"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 171,
+          "end_line": 171,
+          "text": "// 创建文件夹"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 172,
+          "end_line": 172,
+          "text": "// 修改文件夹名称"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 173,
+          "end_line": 173,
+          "text": "// 删除文件夹"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-05-11 11:51:59\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-05-30 15:09:18\n * @Description: 素材相关\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/hooks/useFileType.js",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-05-29 15:13:58\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-05-29 15:32:49\n * @Description: 文件夹分页\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/hooks/usePageList.js",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 21,
+          "end_line": 21,
+          "text": "//  滚动条根据页面适应"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 25,
+          "end_line": 25,
+          "text": "// 滚动"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 33,
+          "end_line": 33,
+          "text": "// 素材列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 43,
+          "end_line": 43,
+          "text": "// 是否到达底部"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 99,
+          "end_line": 99,
+          "text": "// 不好包含跳过条件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 103,
+          "end_line": 103,
+          "text": "// 跳过条件下 判断是否过滤 默认过滤"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 116,
+          "end_line": 116,
+          "text": "// 分页数据"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 120,
+          "end_line": 120,
+          "text": "// 是否到达底部"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 121,
+          "end_line": 121,
+          "text": "// 开始分页"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 122,
+          "end_line": 122,
+          "text": "// 获取分页数据"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 123,
+          "end_line": 123,
+          "text": "// 从第一个开始"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 124,
+          "end_line": 124,
+          "text": "// 下一页"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-05-29 15:39:20\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-09 16:52:59\n * @Description: 通用分页\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/hooks/useAdmin.js",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 17,
+          "end_line": 17,
+          "text": "// 画布转图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 46,
+          "end_line": 46,
+          "text": "// 上传图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 51,
+          "end_line": 51,
+          "text": "// 更新详情"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-06-09 13:02:18\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-10 20:21:41\n * @Description: 管理面板管理\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/hooks/useCalculate.js",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 13,
+          "end_line": 13,
+          "text": "// 获取画布的DOMRect对象"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 16,
+          "end_line": 16,
+          "text": "// 判断拖拽结束的坐标是否在画布外"
+        }
+      ]
+    },
+    {
+      "file": "src/hooks/select.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 24,
+          "end_line": 24,
+          "text": "// 选择id"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 25,
+          "end_line": 25,
+          "text": "// 选择id"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2024-10-07 17:12:29\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:14:13\n * @Description: 通用属性hook\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/router/routes.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 9,
+          "end_line": 9,
+          "text": "// 自动登录功能"
+        }
+      ]
+    },
+    {
+      "file": "src/styles/resetViewUi.less",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 1,
+          "end_line": 1,
+          "text": "// viewUi中buttonGroup下几个button的focus状态下样式存在问题，后边的会覆盖前边的box-shadow,这里给focus元素添加z-index."
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 13,
+          "end_line": 13,
+          "text": "//滚动条移动上去才展示，移开不展示滚动条"
+        },
+        {
+          "type": "block_c",
+          "start_line": 20,
+          "end_line": 20,
+          "text": "/*鼠标移动上去再显示滚动条*/"
+        },
+        {
+          "type": "block_c",
+          "start_line": 22,
+          "end_line": 22,
+          "text": "/* 滚动条的背景颜色 */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 24,
+          "end_line": 24,
+          "text": "/* 滚动条的圆角宽度 */"
+        }
+      ]
+    },
+    {
+      "file": "src/styles/index.less",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 3,
+          "end_line": 3,
+          "text": "// view-ui iconfont (404问题 https://github.com/view-design/ViewUIPlus/issues/212)"
+        }
+      ]
+    },
+    {
+      "file": "src/components/attributeColor.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 38,
+          "end_line": 38,
+          "text": "// 属性值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 43,
+          "end_line": 43,
+          "text": "// 属性获取"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 46,
+          "end_line": 46,
+          "text": "// 不是当前obj，跳过"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 83,
+          "end_line": 83,
+          "text": "// 渐变类型"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 91,
+          "end_line": 91,
+          "text": "// css转Fabric渐变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 106,
+          "end_line": 106,
+          "text": "// pixels or pencentage 像素 或者 百分比"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 122,
+          "end_line": 122,
+          "text": "// 获取字体数据"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-21 10:59:48\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:32:19\n * @Description: 渐变\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "<!-- 通用属性 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/lang.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 45,
+          "end_line": 45,
+          "text": "// 设置语言"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 8,
+          "text": "<!--\n * @Descripttion:\n * @version:\n * @Author: June\n * @Date: 2023-05-20 09:18:28\n * @LastEditors: 秦少卫\n * @LastEditTime: 2023-07-29 22:24:03\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/attributeFont.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 140,
+          "end_line": 140,
+          "text": "// 文字元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 144,
+          "end_line": 144,
+          "text": "// 属性值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 164,
+          "end_line": 164,
+          "text": "// 字体对齐方式"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 166,
+          "end_line": 166,
+          "text": "// 对齐图标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 169,
+          "end_line": 169,
+          "text": "// 属性获取"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 172,
+          "end_line": 172,
+          "text": "// 不是当前obj，跳过"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 189,
+          "end_line": 189,
+          "text": "// 通用属性改变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 215,
+          "end_line": 215,
+          "text": "// 斜体"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 224,
+          "end_line": 224,
+          "text": "// 中划"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 233,
+          "end_line": 233,
+          "text": "// 下划"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 243,
+          "end_line": 243,
+          "text": "// 获取字体数据"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-21 10:35:12\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:32:41\n * @Description: 字体属性\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- <h3>字体属性</h3> -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 22,
+          "end_line": 22,
+          "text": "<!-- 解决无法选中问题 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/importTmpl.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 103,
+          "end_line": 103,
+          "text": "// 替换提示"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 119,
+          "end_line": 119,
+          "text": "// 获取模板数据"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2025-03-18 19:01:39\n * @Description: 导入模板\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- 搜索组件 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 32,
+          "end_line": 32,
+          "text": "<!-- 列表 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 41,
+          "end_line": 41,
+          "text": "<!-- 列表 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/lock.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:20:59\n * @Description: 锁定元素\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/flip.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-13 17:14:52\n * @Description: 元素翻转\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/hide.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 24,
+          "end_line": 24,
+          "text": "// 修改visible属性"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: wuchenguang1998\n * @Date: 2024-05-13 22:34:03\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:20:20\n * @Description: 隐藏或显示元素\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/group.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 35,
+          "end_line": 35,
+          "text": "// 拆分组"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:21:29\n * @Description: 组合与拆分组合\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "<!-- 组合按钮 多选时不可用 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 17,
+          "end_line": 17,
+          "text": "<!-- 拆分组合按钮，为单选且组元素时可用 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/waterMark.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 90,
+          "end_line": 90,
+          "text": "// lt 左上 lr 左上 rt 右上  rb 右下 full 平铺 后续可扩展其他功能"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 109,
+          "end_line": 109,
+          "text": "// 组件不支持boolean"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 110,
+          "end_line": 110,
+          "text": "// 可考虑自定义字体"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 111,
+          "end_line": 111,
+          "text": "// 可考虑自定义颜色"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 112,
+          "end_line": 112,
+          "text": "// lt 左上 rt 右上 lb 左下  rb 右下 full 平铺"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 131,
+          "end_line": 131,
+          "text": "// 转为对应类型  后续再统一处理类型"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: June\n * @Description:\n * @Date: 2023-11-01 11:54:10\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-04-22 00:51:43\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 31,
+          "end_line": 31,
+          "text": "<!-- 解决无法选中问题 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/attributePostion.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 56,
+          "end_line": 56,
+          "text": "// 可修改的元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 73,
+          "end_line": 73,
+          "text": "// 属性值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 83,
+          "end_line": 83,
+          "text": "// 属性获取"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 86,
+          "end_line": 86,
+          "text": "// 不是当前obj，跳过"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 96,
+          "end_line": 96,
+          "text": "// 通用属性改变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 100,
+          "end_line": 100,
+          "text": "// 透明度特殊转换"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 106,
+          "end_line": 106,
+          "text": "// 旋转角度适配"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 122,
+          "end_line": 122,
+          "text": "// 获取字体数据"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-21 09:23:36\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:33:41\n * @Description: file content\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 10,
+          "end_line": 10,
+          "text": "<!-- <h3>位置信息</h3> -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "<!-- 通用属性 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/attributeQrCode.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 145,
+          "end_line": 145,
+          "text": "// 文字元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 150,
+          "end_line": 150,
+          "text": "// 属性值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 165,
+          "end_line": 165,
+          "text": "// 属性获取"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 168,
+          "end_line": 168,
+          "text": "// 不是当前obj，跳过"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 179,
+          "end_line": 179,
+          "text": "// 通用属性改变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 190,
+          "end_line": 190,
+          "text": "// 容错率"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-06-06 20:04:48\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:34:37\n * @Description: 二维码组件\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- <h3>字体属性</h3> -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/attributeBarcode.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 118,
+          "end_line": 118,
+          "text": "// 文字元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 123,
+          "end_line": 123,
+          "text": "// 属性值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 136,
+          "end_line": 136,
+          "text": "// 字体对齐方式"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 138,
+          "end_line": 138,
+          "text": "// 对齐图标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 141,
+          "end_line": 141,
+          "text": "// 属性获取"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 144,
+          "end_line": 144,
+          "text": "// 不是当前obj，跳过"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 160,
+          "end_line": 160,
+          "text": "// 通用属性改变"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-06-06 16:27:21\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:30:43\n * @Description: 条形码插件\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- <h3>字体属性</h3> -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/attribute.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 33,
+          "end_line": 33,
+          "text": "// 通用元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 57,
+          "end_line": 57,
+          "text": "// 文字元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 58,
+          "end_line": 58,
+          "text": "// 通用属性"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 81,
+          "end_line": 81,
+          "text": "// 不是当前obj，跳过"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 96,
+          "end_line": 96,
+          "text": "// 获取字体数据"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 103,
+          "end_line": 103,
+          "text": "// 通用属性改变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 110,
+          "end_line": 110,
+          "text": "// 修改边数"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 3,
+          "end_line": 3,
+          "text": "<!-- 通用属性 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 6,
+          "end_line": 6,
+          "text": "<!-- 多边形边数 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 18,
+          "end_line": 18,
+          "text": "<!-- 颜色 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/attributeBorder.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 67,
+          "end_line": 67,
+          "text": "// 属性值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 149,
+          "end_line": 149,
+          "text": "// 属性获取"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 153,
+          "end_line": 153,
+          "text": "// 不是当前obj，跳过"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 171,
+          "end_line": 171,
+          "text": "// 通用属性改变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 181,
+          "end_line": 181,
+          "text": "// 边框设置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 196,
+          "end_line": 196,
+          "text": "// 获取字体数据"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-21 10:18:57\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:31:43\n * @Description: 边框\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 10,
+          "end_line": 10,
+          "text": "<!-- <h3>边框</h3> -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "<!-- 通用属性 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/myTemplName.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 127,
+          "end_line": 127,
+          "text": "// 自动保存优化"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-11 13:23:48\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-05-30 18:49:59\n * @Description: 文件名称\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/setSize.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: June\n * @LastEditTime: 2024-11-22 15:28:43\n * @Description: 尺寸设置\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 30,
+          "end_line": 30,
+          "text": "<!-- 修改尺寸 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/attributeShadow.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 66,
+          "end_line": 66,
+          "text": "// 属性值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 71,
+          "end_line": 71,
+          "text": "// 属性获取"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 74,
+          "end_line": 74,
+          "text": "// 不是当前obj，跳过"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 81,
+          "end_line": 81,
+          "text": "// 通用属性改变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 95,
+          "end_line": 95,
+          "text": "// 获取字体数据"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-21 10:10:24\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:18:47\n * @Description: 阴影\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- <h3>阴影</h3> -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 13,
+          "end_line": 13,
+          "text": "<!-- 通用属性 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/bgBar.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 71,
+          "end_line": 71,
+          "text": "// 背景颜色设置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 75,
+          "end_line": 75,
+          "text": "// 背景颜色设置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 83,
+          "end_line": 83,
+          "text": "// 加载模板时回显颜色值"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 27,
+          "end_line": 33,
+          "text": "<!-- <div>\n      <Divider plain orientation=\"left\">\n        <h4>蒙版</h4>\n      </Divider>\n\n      <workspaceMask />\n    </div> -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/material.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 68,
+          "end_line": 68,
+          "text": "// 分页格式化"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 81,
+          "end_line": 81,
+          "text": "// 搜索改变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 90,
+          "end_line": 90,
+          "text": "// 分类列表选择"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 97,
+          "end_line": 97,
+          "text": "// 按照类型渲染"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 115,
+          "end_line": 115,
+          "text": "// 默认添加图片"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-17 15:31:24\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-06 17:16:52\n * @Description: 素材列表\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- 搜索组件 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 18,
+          "end_line": 18,
+          "text": "<!-- 分类列表 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 30,
+          "end_line": 30,
+          "text": "<!-- 搜索分页列表 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/attributeId.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 51,
+          "end_line": 51,
+          "text": "// 属性值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 57,
+          "end_line": 57,
+          "text": "// 属性获取"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 60,
+          "end_line": 60,
+          "text": "// 不是当前obj，跳过"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 68,
+          "end_line": 68,
+          "text": "// 通用属性改变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 82,
+          "end_line": 82,
+          "text": "// 获取字体数据"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-21 09:53:33\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:33:27\n * @Description: file content\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- <h3>数据</h3> -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/attributeRounded.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 46,
+          "end_line": 46,
+          "text": "// 属性值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 51,
+          "end_line": 51,
+          "text": "// 属性获取"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 54,
+          "end_line": 54,
+          "text": "// 不是当前obj，跳过"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 61,
+          "end_line": 61,
+          "text": "// 通用属性改变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 77,
+          "end_line": 77,
+          "text": "// 获取圆角数据"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-21 10:18:57\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:35:31\n * @Description: 圆角\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 10,
+          "end_line": 10,
+          "text": "<!-- <h3>圆角</h3> -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "<!-- 通用属性 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/zoom.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-04-21 20:20:20\n * @LastEditors: 秦少卫\n * @LastEditTime: 2023-08-05 18:44:54\n * @Description: 缩放元素\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/filters.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 91,
+          "end_line": 91,
+          "text": "// 无参数滤镜"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 111,
+          "end_line": 111,
+          "text": "// 无参数滤镜修改状态"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 124,
+          "end_line": 124,
+          "text": "// 有参数与组合滤镜修改"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 130,
+          "end_line": 130,
+          "text": "// 组合参数滤镜修改"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 134,
+          "end_line": 134,
+          "text": "// 有参数滤镜修改"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 149,
+          "end_line": 149,
+          "text": "// 无参数滤镜回显"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 154,
+          "end_line": 154,
+          "text": "// 有参数滤镜回显"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 164,
+          "end_line": 164,
+          "text": "// 组合滤镜回显"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 169,
+          "end_line": 169,
+          "text": "// 不回显具体参数"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 184,
+          "end_line": 184,
+          "text": "// 图片地址拼接"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 189,
+          "end_line": 189,
+          "text": "// 设置滤镜值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 205,
+          "end_line": 205,
+          "text": "// 删除"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 207,
+          "end_line": 207,
+          "text": "// 创建"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2023-04-06 23:04:38\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:19:51\n * @Description: 图片滤镜\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 19,
+          "end_line": 19,
+          "text": "<!-- 无参数滤镜 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 39,
+          "end_line": 39,
+          "text": "<!-- 有参数滤镜与组合参数滤镜 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/dragMode.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2023-04-18 08:06:56\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-04-24 12:07:49\n * @Description: 拖拽模式\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/attributeTextContent.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 15,
+          "end_line": 15,
+          "text": "// 不是当前obj，跳过"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 60,
+          "end_line": 60,
+          "text": "<!-- <h3>数据</h3> -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 74,
+          "end_line": 74,
+          "text": "<!-- <h3>数据</h3> -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/colorSelector.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 46,
+          "end_line": 46,
+          "text": "// 角度转换坐标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 57,
+          "end_line": 57,
+          "text": "// 生成线性渐变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 72,
+          "end_line": 72,
+          "text": "// 生成径向渐变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 110,
+          "end_line": 110,
+          "text": "// 是否渐变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 112,
+          "end_line": 112,
+          "text": "// 纯色"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 114,
+          "end_line": 114,
+          "text": "// 渐变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 139,
+          "end_line": 139,
+          "text": "// 回显颜色"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 145,
+          "end_line": 145,
+          "text": "// 渐变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 149,
+          "end_line": 149,
+          "text": "// 控件属性设置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 151,
+          "end_line": 151,
+          "text": "// bar背景设置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 164,
+          "end_line": 164,
+          "text": "// 保存角度，用于下一次选中展示"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 169,
+          "end_line": 169,
+          "text": "// 设置渐变颜色条"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 177,
+          "end_line": 177,
+          "text": "// Fabric渐变bar背景设置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 179,
+          "end_line": 179,
+          "text": "// 百分比排序"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 180,
+          "end_line": 180,
+          "text": "// 防止从模板加载后出现colorStops报错"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 185,
+          "end_line": 185,
+          "text": "// Fabric渐变转css"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 187,
+          "end_line": 187,
+          "text": "// 渐变类型"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 202,
+          "end_line": 202,
+          "text": "// css转Fabric渐变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 216,
+          "end_line": 216,
+          "text": "// 纯色颜色"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 236,
+          "end_line": 236,
+          "text": "// 渐变条"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 248,
+          "end_line": 248,
+          "text": "// 提示弹框"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 265,
+          "end_line": 265,
+          "text": "// 渐变选择器"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2023-02-16 22:52:00\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-05-21 15:15:04\n * @Description: 颜色选择器\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 10,
+          "end_line": 10,
+          "text": "<!-- 颜色开关 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 19,
+          "end_line": 19,
+          "text": "<!-- 渐变 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 22,
+          "end_line": 22,
+          "text": "<!-- 颜色插件 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 33,
+          "end_line": 33,
+          "text": "<!-- 纯色选择器 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/admin.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 63,
+          "end_line": 63,
+          "text": "// 更新模板"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 67,
+          "end_line": 67,
+          "text": "// 新增"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-06-09 13:23:07\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-10 20:17:32\n * @Description: 管理员模式\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/cropperDialog.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 192,
+          "end_line": 192,
+          "text": "// 宽度不变，按照比例修改高度"
+        }
+      ]
+    },
+    {
+      "file": "src/components/previewCurrent.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 8,
+          "text": "<!--\n * @Author: bigFace2019 599069310@qq.com\n * @Date: 2023-04-09 11:19:07\n * @LastEditors: 秦少卫\n * @LastEditTime: 2023-07-05 00:58:02\n * @FilePath: \\vue-fabric-editor\\src\\components\\preview.vue\n * @Description: 预览组件\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/align.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 79,
+          "end_line": 79,
+          "text": "// 左对齐"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 83,
+          "end_line": 83,
+          "text": "// 右对齐"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 87,
+          "end_line": 87,
+          "text": "// 水平居中对齐"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 91,
+          "end_line": 91,
+          "text": "// 垂直居中对齐"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 95,
+          "end_line": 95,
+          "text": "// 顶部对齐"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 99,
+          "end_line": 99,
+          "text": "// 底部对齐"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 103,
+          "end_line": 103,
+          "text": "// 水平平均对齐"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 107,
+          "end_line": 107,
+          "text": "// 垂直平均对齐"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:26:59\n * @Description: 组合元素对齐\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- <h3>对齐</h3> -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 14,
+          "end_line": 14,
+          "text": "<!-- 水平对齐 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 30,
+          "end_line": 30,
+          "text": "<!-- 垂直对齐 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 46,
+          "end_line": 46,
+          "text": "<!-- 平均对齐 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/layer.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 75,
+          "end_line": 75,
+          "text": "// 是否选中元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 80,
+          "end_line": 80,
+          "text": "// 图层类型图标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 110,
+          "end_line": 110,
+          "text": "// 选中元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 118,
+          "end_line": 118,
+          "text": "// 按钮类型"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 142,
+          "end_line": 142,
+          "text": "// 不改原数组 反转"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 146,
+          "end_line": 146,
+          "text": "// 过滤掉辅助线"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:20:43\n * @Description: 图层面板\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 38,
+          "end_line": 38,
+          "text": "<!-- 层级调整按钮 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/replaceImg.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 28,
+          "end_line": 28,
+          "text": "// 替换图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 32,
+          "end_line": 32,
+          "text": "// 图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 34,
+          "end_line": 34,
+          "text": "// 转字符串"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 36,
+          "end_line": 36,
+          "text": "// 字符串转El"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2023-04-06 22:26:57\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:15:32\n * @Description: 图片替换\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/cropperImg.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 46,
+          "end_line": 46,
+          "text": "// 替换图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 50,
+          "end_line": 50,
+          "text": "//     // 图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 52,
+          "end_line": 52,
+          "text": "//     // 转字符串"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 54,
+          "end_line": 54,
+          "text": "//     // 字符串转El"
+        }
+      ]
+    },
+    {
+      "file": "src/components/tools.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 106,
+          "end_line": 106,
+          "text": "// 默认属性"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 160,
+          "end_line": 160,
+          "text": "// 创建完设置宽高，不然宽高会变成自动的值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 163,
+          "end_line": 163,
+          "text": "// 关闭偏移"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 281,
+          "end_line": 281,
+          "text": "// 退出绘制状态"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 20,
+          "end_line": 20,
+          "text": "<!-- 多边形按钮 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 52,
+          "end_line": 52,
+          "text": "<!-- 隐藏功能入口（路径文本） -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/importFile.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 57,
+          "end_line": 57,
+          "text": "// 插入图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 67,
+          "end_line": 67,
+          "text": "// 插入Svg"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 77,
+          "end_line": 77,
+          "text": "// 插入SVG元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 82,
+          "end_line": 82,
+          "text": "// 插入字符串元素"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 100,
+          "end_line": 100,
+          "text": "// 插入图片文件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 105,
+          "end_line": 105,
+          "text": "// 插入页面"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 116,
+          "end_line": 116,
+          "text": "// 插入文件元素"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-06 17:23:50\n * @Description: 插入SVG元素\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 18,
+          "end_line": 18,
+          "text": "<!-- 图片 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 22,
+          "end_line": 22,
+          "text": "<!-- SVG 字符串 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 27,
+          "end_line": 27,
+          "text": "<!-- 插入字符串svg元素 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/imgStroke.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 3,
+          "end_line": 3,
+          "text": "<!-- <Divider plain orientation=\"left\">图像描边</Divider> -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/login.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 125,
+          "end_line": 125,
+          "text": "// 获取用户详情"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 139,
+          "end_line": 139,
+          "text": "// 退出"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 150,
+          "end_line": 150,
+          "text": "// 登录逻辑 ------------------"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 185,
+          "end_line": 185,
+          "text": "// 注册逻辑 分割线--------------------"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-04-24 12:51:24\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-04-24 15:10:46\n * @Description: 登录\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- 登录后 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 24,
+          "end_line": 24,
+          "text": "<!-- 登录前 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 27,
+          "end_line": 27,
+          "text": "<!-- 登录注册弹框 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 31,
+          "end_line": 31,
+          "text": "<!-- 登录 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 64,
+          "end_line": 64,
+          "text": "<!-- 注册 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/fontStyle.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 61,
+          "end_line": 61,
+          "text": "// 按照类型渲染"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 105,
+          "end_line": 105,
+          "text": "// 分页格式化"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 119,
+          "end_line": 119,
+          "text": "// 搜索改变"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 128,
+          "end_line": 128,
+          "text": "// 分类列表选择"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2023-08-05 17:47:35\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-06 16:55:25\n * @Description: 字体样式\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- 搜索组件 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 18,
+          "end_line": 18,
+          "text": "<!-- 分类列表 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 30,
+          "end_line": 30,
+          "text": "<!-- 搜索分页列表 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/save.vue",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 97,
+          "end_line": 99,
+          "text": "/**\n * @desc clear canvas 清空画布\n */"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 9,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-05-11 15:49:01\n * @LastEditors: 秦少卫\n * @LastEditTime: 2023-04-10 14:33:18\n * @Description: 保存文件\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/attributeTextFloat.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 41,
+          "end_line": 41,
+          "text": "// 不是当前obj，跳过"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 55,
+          "end_line": 55,
+          "text": "// 上标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 59,
+          "end_line": 59,
+          "text": "// 下标"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 79,
+          "end_line": 79,
+          "text": "// 获取字体数据"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-06-10 17:52:40\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-13 17:08:59\n * @Description: 小数点下标上标\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/del.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:40:13\n * @Description: 删除元素按钮\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/logo.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-06-11 09:12:24\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-12 09:02:50\n * @Description: logo\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/centerAlign.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-10-07 17:39:38\n * @Description: 多元素或单元素对齐方式\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 16,
+          "end_line": 16,
+          "text": "<!-- 水平集中 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 22,
+          "end_line": 22,
+          "text": "<!-- 水平垂直居中 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 28,
+          "end_line": 28,
+          "text": "<!-- 垂直居中 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/history.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 35,
+          "end_line": 35,
+          "text": "// 后退"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 39,
+          "end_line": 39,
+          "text": "// 重做"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-02-06 17:00:13\n * @Description: 回退重做\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- 后退 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 18,
+          "end_line": 18,
+          "text": "<!-- 重做 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/importJSON.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 49,
+          "end_line": 49,
+          "text": "// 导入文件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 51,
+          "end_line": 51,
+          "text": "// 创建文件"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-05-31 16:58:12\n * @Description: 导入JSON文件\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 27,
+          "end_line": 27,
+          "text": "<!-- 创建设计 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/svgIcon/index.js",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "/*\n * @Author: 秦少卫\n * @Date: 2022-04-20 17:13:36\n * @LastEditors: 秦少卫\n * @LastEditTime: 2022-04-20 17:19:46\n * @Description: file content\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/components/myMaterial/myTempl.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 92,
+          "end_line": 92,
+          "text": "// 组件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 99,
+          "end_line": 99,
+          "text": "// 素材与分页"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 102,
+          "end_line": 102,
+          "text": "// 路由"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 106,
+          "end_line": 106,
+          "text": "// 用户素材API操作"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 109,
+          "end_line": 109,
+          "text": "// 检索条件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 122,
+          "end_line": 122,
+          "text": "// 分页格式化"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 136,
+          "end_line": 136,
+          "text": "// 通用分页"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 162,
+          "end_line": 162,
+          "text": "// 新建文件"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 211,
+          "end_line": 211,
+          "text": "// 进入文件夹"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 221,
+          "end_line": 221,
+          "text": "// 面包屑跳转文件夹"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: June 1601745371@qq.com\n * @LastEditTime: 2024-06-12 14:20:11\n * @Description: 导入模板\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 11,
+          "end_line": 11,
+          "text": "<!-- 搜索组件 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 33,
+          "end_line": 33,
+          "text": "<!-- 面包屑导航 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 44,
+          "end_line": 44,
+          "text": "<!-- 列表 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 53,
+          "end_line": 53,
+          "text": "<!-- 列表 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 55,
+          "end_line": 55,
+          "text": "<!-- 文件夹样式 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 79,
+          "end_line": 79,
+          "text": "<!-- 创建设计 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/myMaterial/index.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 31,
+          "end_line": 31,
+          "text": "// 获取素材列表"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-04-25 15:30:54\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-05-30 11:53:28\n * @Description: 我的素材\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/myMaterial/uploadMaterial.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 53,
+          "end_line": 53,
+          "text": "// 获取素材列表"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 72,
+          "end_line": 72,
+          "text": "// 上传素材"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 91,
+          "end_line": 91,
+          "text": "// 创建素材"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 100,
+          "end_line": 100,
+          "text": "// 添加素材到画布"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 108,
+          "end_line": 108,
+          "text": "// 删除素材"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-04-25 15:30:54\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-07-06 17:13:28\n * @Description: 我的素材\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/myMaterial/components/file.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 127,
+          "end_line": 127,
+          "text": "// 获取模板数据"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 161,
+          "end_line": 161,
+          "text": "// 文件夹"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-30 10:48:00\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-09 17:08:48\n * @Description: 模板文件\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 36,
+          "end_line": 36,
+          "text": "<!-- 迁移文件夹 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/myMaterial/components/fileType.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 97,
+          "end_line": 97,
+          "text": "// 文件夹"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 120,
+          "end_line": 120,
+          "text": "//超出的文本隐藏"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 121,
+          "end_line": 121,
+          "text": "//溢出用省略号显示"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 122,
+          "end_line": 122,
+          "text": "//溢出不换行"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-05-30 10:03:30\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-05-30 18:39:13\n * @Description: 文件夹\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/inputNumber/inputNumber.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 226,
+          "end_line": 226,
+          "text": "// 步长重复定时器"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 244,
+          "end_line": 244,
+          "text": "// 长按时持续触发"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 336,
+          "end_line": 336,
+          "text": "// 滑动相关"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 400,
+          "end_line": 400,
+          "text": "// 导出函数"
+        },
+        {
+          "type": "block_c",
+          "start_line": 15,
+          "end_line": 18,
+          "text": "/**\n     * @zh 从 `formatter` 转换为数字，和 `formatter` 搭配使用\n     * @en Convert from `formatter` to number, and use with `formatter`\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 20,
+          "end_line": 23,
+          "text": "/**\n     * @zh 定义输入框展示值\n     * @en Define the display value of the input\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 25,
+          "end_line": 28,
+          "text": "/**\n     * @zh 最小值\n     * @en Min\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 30,
+          "end_line": 33,
+          "text": "/**\n     * @zh 最大值\n     * @en Max\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 35,
+          "end_line": 38,
+          "text": "/**\n     * @zh 数字精度\n     * @en Precision\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 40,
+          "end_line": 43,
+          "text": "/**\n     * @zh 数字变化步长\n     * @en Number change step\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 45,
+          "end_line": 48,
+          "text": "/**\n     * @zh 绑定值\n     * @en Value\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 50,
+          "end_line": 53,
+          "text": "/**\n     * @zh 默认值（非受控模式）\n     * @en Default value (uncontrolled mode)\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 55,
+          "end_line": 58,
+          "text": "/**\n     * @zh 触发 `v-model` 的事件\n     * @en Trigger event for `v-model`\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 60,
+          "end_line": 62,
+          "text": "/**\n     * @zh 模式（false：embed按钮内嵌模式，true：button左右按钮模式）\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 64,
+          "end_line": 67,
+          "text": "/**\n     * @zh 是否隐藏按钮（仅在`embed`模式可用）\n     * @en Whether to hide the button (only available in `embed` mode)\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 71,
+          "end_line": 76,
+          "text": "/**\n     * @zh 输入框大小\n     * @en Input size\n     * @values 'small','large','default'\n     * @defaultValue 'default'\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 78,
+          "end_line": 81,
+          "text": "/**\n     * @zh 是否禁用\n     * @en Whether to disable\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 83,
+          "end_line": 87,
+          "text": "/**\n     * @zh 只读\n     * @en Readonly\n     * @version 3.33.1\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 89,
+          "end_line": 92,
+          "text": "/**\n     * @zh 输入框提示文字\n     * @en Input prompt text\n     */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 405,
+          "end_line": 409,
+          "text": "/**\n   * @zh 使输入框获取焦点\n   * @en Make the input box focus\n   * @public\n   */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 413,
+          "end_line": 417,
+          "text": "/**\n   * @zh 使输入框失去焦点\n   * @en Make the input box lose focus\n   * @public\n   */"
+        }
+      ]
+    },
+    {
+      "file": "src/components/color-picker/index.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 117,
+          "end_line": 117,
+          "text": "// 图案"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 138,
+          "end_line": 138,
+          "text": "// 颜色、渐变、图片"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 163,
+          "end_line": 163,
+          "text": "// 是否可以改变 palette sliderHux sliderAlpha 的 pointer 位置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 167,
+          "end_line": 167,
+          "text": "// 历史记录"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 207,
+          "end_line": 207,
+          "text": "// TODO: 添加选择历史记录"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 210,
+          "end_line": 210,
+          "text": "// 如果已经存在就提到前面来，避免重复"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 218,
+          "end_line": 218,
+          "text": "// 把最新的颜色放在头部"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 366,
+          "end_line": 366,
+          "text": "// 纯色时value和props.value 一样导致不更新"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 417,
+          "end_line": 417,
+          "text": "// TODO: 图案"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 428,
+          "end_line": 428,
+          "text": "// 通过 palette sliderHux sliderAlpha 交互改变 pointer 位置"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 429,
+          "end_line": 429,
+          "text": "// 已经改变 hsla 的值并触发 update:value"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 430,
+          "end_line": 430,
+          "text": "// watch props.value 再调用当前方法时无需再更新 hsla"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 513,
+          "end_line": 513,
+          "text": "// 初始化一个EyeDropper对象"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 516,
+          "end_line": 516,
+          "text": "// 开始拾取颜色"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 539,
+          "end_line": 539,
+          "text": "// 移除空格"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: ShawnPhang\n * @Date: 2023-05-26 17:42:26\n * @Description: 调色板\n * @LastEditors: June 1601745371@qq.com\n * @LastEditTime: 2024-06-20 17:46:09\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 24,
+          "end_line": 24,
+          "text": "<!-- tabindex=\"-1\" 是元素可以触发 keydown 事件 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/color-picker/comps/TabPanel.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 20,
+          "end_line": 20,
+          "text": "// Tabs 会用到 label"
+        }
+      ]
+    },
+    {
+      "file": "src/components/color-picker/comps/Tabs.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 53,
+          "end_line": 53,
+          "text": "// 初始化数据"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 67,
+          "end_line": 67,
+          "text": "// 切换 tab 内容"
+        }
+      ]
+    },
+    {
+      "file": "src/components/color-picker/comps/AngleHandle.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 68,
+          "end_line": 68,
+          "text": "// 计算相对于原点的坐标差值"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 71,
+          "end_line": 71,
+          "text": "// 计算夹角（弧度）"
+        },
+        {
+          "type": "line_cpp",
+          "start_line": 73,
+          "end_line": 73,
+          "text": "// 将弧度转换为角度"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: ShawnPhang\n * @Date: 2023-11-29 10:34:54\n * @Description: 角度手柄\n * @LastEditors: ShawnPhang <https://m.palxp.cn>\n * @LastEditTime: 2023-11-29 19:24:14\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/color-picker/comps/svg.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: ShawnPhang\n * @Date: 2023-05-29 15:41:22\n * @Description: 吸管 SVG\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-05-21 11:45:15\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/color-picker/utils/moveable.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 53,
+          "end_line": 53,
+          "text": "// elRect 可能不准确，这里更新一下"
+        }
+      ]
+    },
+    {
+      "file": "src/components/color-picker/utils/helper.ts",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 27,
+          "end_line": 32,
+          "text": "/**\n * 显示全局提示\n * @param content\n * @param tooltipVisible\n * @returns\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/components/common/pageList.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 65,
+          "end_line": 65,
+          "text": "// 通用分页"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-06-11 16:34:23\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-12 15:41:52\n * @Description: 分页组件\n-->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 10,
+          "end_line": 10,
+          "text": "<!-- 列表 -->"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 20,
+          "end_line": 20,
+          "text": "<!-- 列表 -->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/common/searchType.vue",
+      "matches": [
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-06-11 16:04:59\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-12 16:37:40\n * @Description: 搜索组件\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/common/typeList.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 54,
+          "end_line": 54,
+          "text": "// 素材分类"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2024-06-11 16:17:17\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-06-12 15:43:54\n * @Description: 列表组件\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/components/common/modalSzie.vue",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 68,
+          "end_line": 68,
+          "text": "// 获取素材"
+        },
+        {
+          "type": "html_comment",
+          "start_line": 1,
+          "end_line": 7,
+          "text": "<!--\n * @Author: 秦少卫\n * @Date: 2022-09-03 19:16:55\n * @LastEditors: 秦少卫\n * @LastEditTime: 2024-05-11 19:09:45\n * @Description: 公共尺寸\n-->"
+        }
+      ]
+    },
+    {
+      "file": "src/utils/local.ts",
+      "matches": [
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 4,
+          "text": "/**\n * get localStorage 获取本地存储\n * @param { String } key\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 11,
+          "end_line": 15,
+          "text": "/**\n * set localStorage 设置本地存储\n * @param { String } key\n * @param value\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 22,
+          "end_line": 25,
+          "text": "/**\n * remove localStorage 移除某个本地存储\n * @param { String } key\n */"
+        },
+        {
+          "type": "block_c",
+          "start_line": 31,
+          "end_line": 33,
+          "text": "/**\n * clear localStorage 清除本地存储\n */"
+        }
+      ]
+    },
+    {
+      "file": "src/utils/math.ts",
+      "matches": [
+        {
+          "type": "line_cpp",
+          "start_line": 15,
+          "end_line": 15,
+          "text": "// 画圆取顶点坐标"
+        },
+        {
+          "type": "block_c",
+          "start_line": 1,
+          "end_line": 6,
+          "text": "/**\n * 获取多边形顶点坐标\n * @param edges 变数\n * @param radius 半径\n * @returns 坐标数组\n */"
+        }
+      ]
+    }
+  ]
+}

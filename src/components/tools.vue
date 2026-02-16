@@ -144,7 +144,7 @@ const addTriangle = (event) => {
     width: 400,
     height: 400,
     fill: '#92706BFF',
-    name: '三角形',
+    name: t('shapes.triangle'),
   });
   canvasEditor.addBaseType(triangle, { center: true, event });
 };
@@ -154,7 +154,7 @@ const addPolygon = (event) => {
   const polygon = new fabric.Polygon(getPolygonVertices(5, 200), {
     ...defaultPosition,
     fill: '#CCCCCCFF',
-    name: '多边形',
+    name: t('shapes.polygon'),
   });
   polygon.set({
     // 创建完设置宽高，不然宽高会变成自动的值
@@ -176,7 +176,7 @@ const addCircle = (event) => {
     radius: 150,
     fill: '#57606BFF',
     // id: uuid(),
-    name: '圆形',
+    name: t('shapes.circle'),
   });
   canvasEditor.addBaseType(circle, { center: true, event });
 };
@@ -188,7 +188,7 @@ const addRect = (event) => {
     fill: '#F57274FF',
     width: 400,
     height: 400,
-    name: '矩形',
+    name: t('shapes.rect'),
   });
 
   canvasEditor.addBaseType(rect, { center: true, event });

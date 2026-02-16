@@ -47,17 +47,17 @@
     "text": "WaterMark",
     "modalTitle": "WaterMark Setting",
     "setting": {
-        "name": "Mark Name",
-        "size": "MarK Size",
-        "angle": "Mark Angle",
-        "position": {
-            "label": "Mark Position",
-            "lt": "Left Top",
-            "rt": "Right Top",
-            "lb": "Left Bottom",
-            "rb": "Right Bottom",
-            "full": "Full"
-        }
+      "name": "Mark Name",
+      "size": "MarK Size",
+      "angle": "Mark Angle",
+      "position": {
+        "label": "Mark Position",
+        "lt": "Left Top",
+        "rt": "Right Top",
+        "lb": "Left Bottom",
+        "rb": "Right Bottom",
+        "full": "Full"
+      }
     }
   },
   "upload_background": "Carregar plano de fundo",
@@ -81,7 +81,39 @@
     "select_image": "Por favor, selecione uma imagem de plano de fundo",
     "select_file": "Selecione um arquivo",
     "copied_sucessful": "A cópia foi bem sucedida",
-    "fail_copy": "a cópia falhou"
+    "fail_copy": "a cópia falhou",
+    "please_login": "Por favor, entre",
+    "check_size": "Por favor, verifique as dimensões"
+  },
+
+  "pageList": {
+    "end": "Já chegou ao fim",
+    "empty": "Sem conteúdo"
+  },
+
+  "search": {
+    "in_type": "Pesquisar em {type}"
+  },
+
+  "all": "Tudo",
+
+  "shapes": {
+    "triangle": "Triângulo",
+    "polygon": "Polígono",
+    "circle": "Círculo",
+    "rect": "Retângulo"
+  },
+
+  "layer": {
+    "group": "Agrupar",
+    "image": "Imagem",
+    "rect": "Retângulo",
+    "circle": "Círculo",
+    "triangle": "Triângulo",
+    "polygon": "Polígono",
+    "path": "Caminho",
+    "default": "Elemento padrão",
+    "empty": "Sem camadas"
   },
   "fruits": "Frutas de desenhos animados",
   "sports": "Esportes",
@@ -123,6 +155,169 @@
     "offset_x": "X",
     "offset_y": "Y",
     "rx_ry": "Rounded",
-    "picture_filter": "Filtro"
-  }
+    "picture_filter": "Filtro",
+    "linkData": "Dados vinculados",
+    "borderRadiusX": "Raio de canto horizontal",
+    "borderRadiusY": "Raio de canto vertical"
+  },
+  "bgSeting": {
+    "size": "Tamanho",
+    "color": "Cor",
+    "colorMacthing": "Combinação de cores",
+    "width": "Largura",
+    "height": "Altura"
+  },
+  "flip": {
+    "x": "Inverter horizontalmente",
+    "y": "Inverter verticalmente"
+  },
+  "attrSeting": {
+    "group": "Agrupar",
+    "unGroup": "Desagrupar",
+    "flip": {
+      "name": "Virar",
+      "x": "Inverter horizontalmente",
+      "y": "Inverter verticalmente"
+    },
+    "align": {
+      "name": "Alinhar",
+      "left": "Alinhar à esquerda",
+      "centerX": "Centralizar horizontalmente",
+      "right": "Alinhar à direita",
+      "top": "Alinhar ao topo",
+      "bottom": "Alinhar à base",
+      "centerY": "Centralizar verticalmente",
+      "averageX": "Distribuir horizontalmente",
+      "averageY": "Distribuir verticalmente"
+    },
+    "centerAlign": {
+      "name": "Centralizar",
+      "centerX": "Centralizar horizontalmente",
+      "center": "Centralizar horizontal e verticalmente",
+      "centerY": "Centralizar verticalmente"
+    }
+  },
+  "textFloat": "Decimal",
+  "font_style": "Estilo de fonte",
+  "placeholder": "Por favor, insira",
+  "code_img": "Imagem de código de barras",
+  "save": {
+    "empty": "Limpar",
+    "down": "Baixar",
+    "save_my_spase": "Salvar no meu espaço",
+    "save_as_picture": "Imagem PNG",
+    "save_as_svg": "Imagem SVG",
+    "copy_to_clipboard": "Copiar para a área de transferência",
+    "copy_to_clipboardstr": "Copiar string para a área de transferência",
+    "save_as_json": "Salvar como JSON"
+  },
+  "my_spase": {
+    "remove_templ": "Remover modelo",
+    "remove_templTip": "Confirmar remoção do modelo?",
+    "remove_file_type": "Confirmar remoção da pasta?",
+    "remove_file_type_Tip": "Confirmar remoção do modelo?"
+  },
+  "importFiles": {
+    "file": "Arquivo",
+    "createDesign": {
+      "title": "Criar design",
+      "customSize": "Tamanho personalizado",
+      "systemSize": "Tamanho recomendado pelo sistema",
+      "width": "Largura",
+      "height": "Altura",
+      "create": "Criar"
+    },
+    "importFiles": "Importar arquivos"
+  },
+  "repleaceImg": "Substituir imagem",
+  "cropperImg": "Recortar imagem",
+  "createClip": "Adicionar recorte",
+  "removeClip": "Remover recorte",
+  "polygonClip": "Polígono",
+  "rectClip": "Retângulo",
+  "circleClip": "Círculo",
+  "triangleClip": "Triângulo",
+  "polygonClipInverted": "Polígono (invertido)",
+  "rectClipInverted": "Retângulo (invertido)",
+  "circleClipInverted": "Círculo (invertido)",
+  "triangleClipInverted": "Triângulo (invertido)",
+  "material": {
+    "cartoon": "Material"
+  },
+  "filters": {
+    "simple": "Filtro simples",
+    "complex": "Filtro complexo",
+    "Invert": "Inverter",
+    "Sepia": "Sépia",
+    "BlackWhite": "Preto e branco",
+    "Brownie": "Brownie",
+    "Vintage": "Retrô",
+    "Kodachrome": "Kodachrome",
+    "technicolor": "Technicolor",
+    "Polaroid": "Polaroid",
+    "Grayscale": "Tons de cinza",
+    "GrayscaleList": {
+      "average": "Média",
+      "lightness": "Claridade",
+      "luminosity": "Luminosidade"
+    },
+    "RemoveColor": "Remover cor",
+    "Brightness": "Brilho",
+    "Contrast": "Contraste",
+    "Saturation": "Saturação",
+    "Vibrance": "Vibração",
+    "HueRotation": "Matiz",
+    "Noise": "Ruído",
+    "Pixelate": "Pixelizar",
+    "Blur": "Desfoque",
+    "Gamma": "Gamma"
+  },
+  "quick": {
+    "del": "Excluir",
+    "copy": "Copiar",
+    "lock": "Bloquear",
+    "unlock": "Desbloquear",
+    "hide": "Ocultar",
+    "editPoly": "Editar polígono"
+  },
+  "history": {
+    "revocation": "Desfazer",
+    "redo": "Refazer"
+  },
+  "setSizeTip": "Redimensionar a tela",
+  "tip": "Dica",
+  "clearTip": "Tem certeza que deseja limpar?",
+  "replaceTip": "Tem certeza que deseja adicionar à tela?",
+  "ok": "Confirmar",
+  "cancel": "Cancelar",
+  "cleanUp": "Limpar",
+  "login": {
+    "title": "Bem-vindo",
+    "welcome": "Bem-vindo",
+    "login": "Entrar",
+    "register": "Registrar",
+    "identifier": "Nome de usuário",
+    "username": "Nome de usuário",
+    "password": "Senha",
+    "email": "Email",
+    "identifierValidate": "Por favor, insira o nome de usuário",
+    "passwordValidate": "Por favor, insira uma senha de pelo menos 6 caracteres",
+    "emailValidate": "Por favor, insira um endereço de email válido",
+    "logoutTip": "Tem certeza que deseja sair?",
+    "logoutSuccessTip": "Logout bem-sucedido"
+  },
+  "myMaterial": {
+    "uploadBtn": "Enviar material"
+  },
+  "admin": {
+    "btnTitle": "Administração",
+    "setToken": "Definir Token",
+    "save": "Salvar",
+    "create": "Criar",
+    "addTempl": "Adicionar modelo",
+    "addTemplPlaceholder": "Por favor, insira o nome do modelo",
+    "addTemplCheckTip": "O nome do modelo não pode estar vazio"
+  },
+  "mine": "Meu",
+  "batch": "Lote"
 }

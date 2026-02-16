@@ -52,9 +52,9 @@ const cbMap = {
   async clipboard() {
     try {
       await canvasEditor.clipboard();
-      Message.success('复制成功');
+      Message.success(t('alert.copied_sucessful'));
     } catch (error) {
-      Message.error('复制失败');
+      Message.error(t('alert.fail_copy'));
     }
   },
   saveJson() {
@@ -69,9 +69,9 @@ const cbMap = {
   async clipboardBase64() {
     try {
       await canvasEditor.clipboardBase64();
-      Message.success('复制成功');
+      Message.success(t('alert.copied_sucessful'));
     } catch (error) {
-      Message.error('复制失败');
+      Message.error(t('alert.fail_copy'));
     }
   },
   async saveMyClould() {
@@ -84,7 +84,7 @@ const cbMap = {
         routerToId(res.data.data.id);
       }
     } catch (error) {
-      Message.warning('请登录');
+      Message.warning(t('alert.please_login'));
     }
     Spin.hide();
   },

@@ -137,8 +137,40 @@
     "loading_data": "Loading data...",
     "select_image": "Please select a background image",
     "select_file": "Select a file",
-    "copied_sucessful": "复制成功",
-    "fail_copy": "复制失败"
+    "copied_sucessful": "Copied successfully",
+    "fail_copy": "Copy failed",
+    "please_login": "Please login",
+    "check_size": "Please check the size"
+  },
+
+  "pageList": {
+    "end": "You've reached the end",
+    "empty": "No content"
+  },
+
+  "search": {
+    "in_type": "Search in {type}"
+  },
+
+  "all": "All",
+
+  "shapes": {
+    "triangle": "Triangle",
+    "polygon": "Polygon",
+    "circle": "Circle",
+    "rect": "Rectangle"
+  },
+
+  "layer": {
+    "group": "Group",
+    "image": "Image",
+    "rect": "Rectangle",
+    "circle": "Circle",
+    "triangle": "Triangle",
+    "polygon": "Polygon",
+    "path": "Path",
+    "default": "Default element",
+    "empty": "No layers"
   },
   "fruits": "Fruits",
   "sports": "Sports",
@@ -191,5 +223,115 @@
   "ok": "ok",
   "cancel": "cancel",
   "cleanUp": "cleanUp",
+  "bgSeting": {
+    "size": "Size",
+    "color": "Color",
+    "colorMacthing": "Color Matching",
+    "width": "Width",
+    "height": "Height"
+  },
+  "attrSeting": {
+    "group": "Group",
+    "unGroup": "Ungroup",
+    "flip": {
+      "name": "Flip",
+      "x": "Flip Horizontal",
+      "y": "Flip Vertical"
+    },
+    "align": {
+      "name": "Align",
+      "left": "Left Align",
+      "centerX": "Center Horizontally",
+      "right": "Right Align",
+      "top": "Top Align",
+      "bottom": "Bottom Align",
+      "centerY": "Center Vertically",
+      "averageX": "Distribute Horizontally",
+      "averageY": "Distribute Vertically"
+    },
+    "centerAlign": {
+      "name": "Center",
+      "centerX": "Center Horizontally",
+      "center": "Center Horizontally and Vertically",
+      "centerY": "Center Vertically"
+    }
+  },
+  "textFloat": "Decimal",
+  "font_style": "Font Style",
+  "save": {
+    "empty": "Clear",
+    "down": "Download",
+    "save_my_spase": "Save to my space",
+    "save_as_picture": "PNG Picture",
+    "save_as_svg": "SVG Picture",
+    "copy_to_clipboard": "Copy to clipboard",
+    "copy_to_clipboardstr": "Copy string to clipboard",
+    "save_as_json": "Save as JSON"
+  },
+  "my_spase": {
+    "remove_templ": "Remove template",
+    "remove_templTip": "Confirm remove template?",
+    "remove_file_type": "Confirm remove folder?",
+    "remove_file_type_Tip": "Confirm remove template?"
+  },
+  "importFiles": {
+    "file": "File",
+    "createDesign": {
+      "title": "Create Design",
+      "customSize": "Custom Size",
+      "systemSize": "System Recommended Size",
+      "width": "Width",
+      "height": "Height",
+      "create": "Create"
+    },
+    "importFiles": "Import files"
+  },
+  "cropperImg": "Crop image",
+  "createClip": "Add clip",
+  "removeClip": "Remove clip",
+  "polygonClip": "Polygon",
+  "rectClip": "Rectangle",
+  "circleClip": "Circle",
+  "triangleClip": "Triangle",
+  "polygonClipInverted": "Polygon (inverted)",
+  "rectClipInverted": "Rectangle (inverted)",
+  "circleClipInverted": "Circle (inverted)",
+  "triangleClipInverted": "Triangle (inverted)",
+  "quick": {
+    "del": "Delete",
+    "copy": "Copy",
+    "lock": "Lock",
+    "unlock": "Unlock",
+    "hide": "Hide",
+    "editPoly": "Edit polygon"
+  },
+  "login": {
+    "title": "Welcome",
+    "welcome": "Welcome",
+    "login": "Login",
+    "register": "Register",
+    "identifier": "Username",
+    "username": "Username",
+    "password": "Password",
+    "email": "Email",
+    "identifierValidate": "Please enter username",
+    "passwordValidate": "Please enter a password of at least 6 characters",
+    "emailValidate": "Please enter a valid email address",
+    "logoutTip": "Are you sure you want to logout?",
+    "logoutSuccessTip": "Logout successful"
+  },
+  "myMaterial": {
+    "uploadBtn": "Upload material"
+  },
+  "admin": {
+    "btnTitle": "Admin",
+    "setToken": "Set Token",
+    "save": "Save",
+    "create": "Create",
+    "addTempl": "Add template",
+    "addTemplPlaceholder": "Please enter template name",
+    "addTemplCheckTip": "Template name cannot be empty"
+  },
+  "batch": "Batch",
   "mine": "Mine"
 }

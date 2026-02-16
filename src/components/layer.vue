@@ -46,13 +46,14 @@
       </div>
     </template>
     <template v-else>
-      <p class="empty-text">暂无图层</p>
+      <p class="empty-text">{{ $t('layer.empty') }}</p>
     </template>
   </div>
 </template>
 
 <script setup name="Layer">
 import { uniqBy } from 'lodash-es';
+import { useI18n } from 'vue-i18n';
 import useSelect from '@/hooks/select';
 import groupIcon from '@/assets/icon/layer/group.svg?raw';
 import textbox from '@/assets/icon/layer/textbox.svg?raw';
@@ -92,20 +93,22 @@ const iconType = (type) => {
   const defaultIcon = '';
   return iconType[type] || defaultIcon;
 };
+const { t } = useI18n();
+
 const textType = (type, item) => {
   if (type.includes('text')) {
     return item.name || item.text;
   }
   const typeText = {
-    group: '组合',
-    image: '图片',
-    rect: '矩形',
-    circle: '圆形',
-    triangle: '三角形',
-    polygon: '多边形',
-    path: '路径',
+    group: t('layer.group'),
+    image: t('layer.image'),
+    rect: t('layer.rect'),
+    circle: t('layer.circle'),
+    triangle: t('layer.triangle'),
+    polygon: t('layer.polygon'),
+    path: t('layer.path'),
   };
-  return typeText[type] || '默认元素';
+  return typeText[type] || t('layer.default');
 };
 // 选中元素
 const select = (id) => {

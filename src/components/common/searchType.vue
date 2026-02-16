@@ -23,7 +23,7 @@
     </Select>
     <Input
       class="input"
-      :placeholder="`在${typeText}中搜索`"
+      :placeholder="t('search.in_type', { type: typeText })"
       v-model="searchKeyWord"
       :disabled="loading"
       clearable
@@ -36,6 +36,7 @@
 
 <script name="ImportJson" setup>
 import { debounce } from 'lodash-es';
+import { useI18n } from 'vue-i18n';
 
 const props = defineProps({
   typeListApi: {
@@ -50,9 +51,11 @@ const loading = ref(false);
 const typeValue = ref('');
 const searchKeyWord = ref('');
 const typeList = ref([]);
+const { t } = useI18n();
+
 const typeText = computed(() => {
   const info = typeList.value.find((item) => item.value === typeValue.value);
-  return info?.label || '全部';
+  return info?.label || t('all');
 });
 
 onMounted(async () => {
@@ -68,7 +71,7 @@ onMounted(async () => {
     });
     typeList.value = [
       {
-        label: '全部',
+        label: t('all'),
         value: '',
       },
       ...list,

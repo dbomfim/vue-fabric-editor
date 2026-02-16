@@ -34,7 +34,9 @@
         </div>
       </div>
       <Spin size="large" fix :show="pageLoading"></Spin>
-      <Divider plain v-if="isDownBottom">{{ pageData.length ? '已经到底了' : '暂无内容' }}</Divider>
+      <Divider plain v-if="isDownBottom">
+        {{ pageData.length ? $t('pageList.end') : $t('pageList.empty') }}
+      </Divider>
     </Scroll>
   </div>
 </template>

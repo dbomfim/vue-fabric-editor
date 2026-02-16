@@ -6,22 +6,24 @@
  * @LastEditTime: 2023-11-01 12:01:24
  */
 import { createI18n } from 'vue-i18n';
-import zh from 'view-ui-plus/dist/locale/zh-CN';
-import en from 'view-ui-plus/dist/locale/en-US'; //新版本把'iview'改成'view-design'
+import en from 'view-ui-plus/dist/locale/en-US';
+import pt from 'view-ui-plus/dist/locale/pt-BR';
 import US from './en.json';
-import CN from './zh.json';
+import BR from './pt.json';
 import { getLocal, setLocal } from '@/utils/local';
 import { LANG } from '@/config/constants/app';
 
 const messages = {
-  en: Object.assign(US, en), //将自己的英文包和iview提供的结合
-  zh: Object.assign(CN, zh), //将自己的中文包和iview提供的结合
+  en: Object.assign(US, en),
+  pt: Object.assign(BR, pt),
 };
 
 function getLocalLang() {
   let localLang = getLocal(LANG);
+
   if (!localLang) {
     let defaultLang = navigator.language;
+
     if (defaultLang) {
       // eslint-disable-next-line prefer-destructuring
       defaultLang = defaultLang.split('-')[0];

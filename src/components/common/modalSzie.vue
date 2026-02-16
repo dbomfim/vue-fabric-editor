@@ -12,11 +12,11 @@
       {{ $t('importFiles.createDesign.customSize') }}
     </h3>
     <Form ref="formInline" inline :label-width="40">
-      <FormItem label="宽度">
-        <InputNumber v-model="width" :min="1" placeholder="请输入"></InputNumber>
+      <FormItem :label="$t('width')">
+        <InputNumber v-model="width" :min="1" :placeholder="$t('placeholder')"></InputNumber>
       </FormItem>
-      <FormItem label="高度">
-        <InputNumber v-model="height" :min="1" placeholder="请输入"></InputNumber>
+      <FormItem :label="$t('height')">
+        <InputNumber v-model="height" :min="1" :placeholder="$t('placeholder')"></InputNumber>
       </FormItem>
       <FormItem :label-width="0">
         <Button type="primary" @click="customSizeCreate">
@@ -48,6 +48,7 @@
 <script name="ImportJson" setup>
 import useSelect from '@/hooks/select';
 import { Message } from 'view-ui-plus';
+import { useI18n } from 'vue-i18n';
 const { canvasEditor } = useSelect();
 const emit = defineEmits(['set']);
 
@@ -77,12 +78,14 @@ const setSize = (itemString) => {
   height.value = Number(h);
 };
 
+const { t } = useI18n();
+
 const customSizeCreate = async () => {
   if (width.value && height.value) {
     emit('set', width.value, height.value);
     modal.value = false;
   } else {
-    Message.warning('请检查尺寸');
+    Message.warning(t('alert.check_size'));
   }
 };
 
