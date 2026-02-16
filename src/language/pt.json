@@ -35,28 +35,32 @@
   "insert_picture": "Inserir imagem",
   "select_image": "Selecionar arquivo de imagem",
   "insertFile": {
-    "remarks": "插入文件",
-    "insert": "insert",
-    "insert_picture": "Insert picture",
-    "insert_SVG": "Insert SVG",
-    "insert_SVGStr": "Insert SVG String",
-    "insert_SVGStr_placeholder": "Please enter SVG String",
-    "modal_tittle": "Please enter"
+    "remarks": "Inserir arquivo",
+    "insert": "Inserir",
+    "insert_picture": "Inserir imagem",
+    "insert_SVG": "Inserir SVG",
+    "insert_SVGStr": "Inserir String SVG",
+    "insert_SVGStr_placeholder": "Por favor, insira a String SVG",
+    "modal_tittle": "Por favor, insira"
   },
   "waterMark": {
-    "text": "WaterMark",
-    "modalTitle": "WaterMark Setting",
+    "text": "Marca d'água",
+    "modalTitle": "Configuração de marca d'água",
     "setting": {
-      "name": "Mark Name",
-      "size": "MarK Size",
-      "angle": "Mark Angle",
+      "name": "Nome da marca",
+      "name_required": "O nome da marca d'água não pode estar vazio",
+      "size": "Tamanho da marca",
+      "color": "Cor",
+      "angle": "Ângulo da marca",
+      "horizontal": "Horizontal",
+      "diagonal": "Diagonal",
       "position": {
-        "label": "Mark Position",
-        "lt": "Left Top",
-        "rt": "Right Top",
-        "lb": "Left Bottom",
-        "rb": "Right Bottom",
-        "full": "Full"
+        "label": "Posição da marca",
+        "lt": "Superior esquerdo",
+        "rt": "Superior direito",
+        "lb": "Inferior esquerdo",
+        "rb": "Inferior direito",
+        "full": "Completo"
       }
     }
   },
@@ -319,5 +323,43 @@
     "addTemplCheckTip": "O nome do modelo não pode estar vazio"
   },
   "mine": "Meu",
-  "batch": "Lote"
+  "batch": "Lote",
+  "colorModes": {
+    "solid": "Cor sólida",
+    "gradient": "Gradiente",
+    "pattern": "Padrão"
+  },
+  "common": {
+    "copy_success": "Copiado com sucesso",
+    "create_success": "Criado com sucesso",
+    "delete_success": "Excluído com sucesso",
+    "save_success": "Salvo com sucesso",
+    "rename": "Renomear",
+    "rename_folder": "Renomear pasta",
+    "delete": "Excluir",
+    "new_folder": "Nova pasta",
+    "transfer_folder": "Transferir pasta",
+    "select_transfer_folder": "Selecione a pasta de destino",
+    "enter_keyword": "Insira a palavra-chave",
+    "enter_filename": "Insira o nome do arquivo",
+    "filename_required": "O nome do arquivo não pode estar vazio",
+    "enter_folder_name": "Insira o nome da pasta",
+    "folder_name_required": "O nome da pasta não pode estar vazio",
+    "template_name": "Nome do modelo",
+    "image_label": "Imagem",
+    "margin": "Margem"
+  },
+  "attributes_units": {
+    "sides": "Lados",
+    "font_size": "Tamanho da fonte",
+    "width_unit": "Largura",
+    "margin_unit": "Margem"
+  },
+  "fonts": {
+    "han_style": "Estilo Han",
+    "dynacomware_bold": "DynaComware Negrito"
+  },
+  "dateFormat": {
+    "full": "DD/MM/YYYY HH:mm"
+  }
 }

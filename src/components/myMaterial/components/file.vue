@@ -24,9 +24,9 @@
           </Button>
           <template #list>
             <DropdownMenu>
-              <DropdownItem name="reName">重命名</DropdownItem>
-              <DropdownItem name="delete">删除</DropdownItem>
-              <DropdownItem name="transfer">迁移目录</DropdownItem>
+              <DropdownItem name="reName">{{ t('common.rename') }}</DropdownItem>
+              <DropdownItem name="delete">{{ t('common.delete') }}</DropdownItem>
+              <DropdownItem name="transfer">{{ t('common.transfer_folder') }}</DropdownItem>
             </DropdownMenu>
           </template>
         </Dropdown>
@@ -34,7 +34,11 @@
     </div>
   </Tooltip>
   <!-- 迁移文件夹 -->
-  <Modal v-model="modalVisable" title="请选择迁移目录" @on-ok="transferRequest">
+  <Modal
+    v-model="modalVisable"
+    :title="t('common.select_transfer_folder')"
+    @on-ok="transferRequest"
+  >
     <TreeSelect v-model="fileTypeId" :data="treeData" v-width="200" />
   </Modal>
   <!--  -->
@@ -89,18 +93,18 @@ const fileName = ref('');
 const reNameFile = () => {
   fileName.value = props.name;
   Modal.confirm({
-    title: '重命名',
+    title: t('common.rename'),
     render: (h) => {
       return h(Input, {
         size: 'large',
         modelValue: fileName,
         autofocus: true,
-        placeholder: '请输入文件名称',
+        placeholder: t('common.enter_filename'),
       });
     },
     onOk: async () => {
       if (fileName.value === '') {
-        Message.warning('文件名称不能为空');
+        Message.warning(t('common.filename_required'));
         return;
       }
       await reNameFileType(fileName.value, props.itemId);

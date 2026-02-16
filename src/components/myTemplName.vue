@@ -10,7 +10,7 @@
   <div style="display: inline-block" v-if="route?.query?.id">
     <Input
       v-model="fileName"
-      placeholder="请输入文件名称"
+      :placeholder="t('common.enter_filename')"
       style="width: 190px"
       size="small"
       @on-change="changeFileName"
@@ -30,6 +30,9 @@ import useMaterial from '@/hooks/useMaterial';
 import { useRoute, useRouter } from 'vue-router';
 import useSelect from '@/hooks/select';
 import { getTmplList } from '@/api/user';
+import { useI18n } from 'vue-i18n';
+
+const { t } = useI18n();
 
 // const APIHOST = import.meta.env.APP_APIHOST;
 import qs from 'qs';
@@ -106,8 +109,8 @@ const queryTemplIdByProId = (projectid) => {
 
 const saveTempl = () => {
   if (fileName.value === '') {
-    Message.warning('文件名称不能为空');
-    fileName.value = '默认文件名称';
+    Message.warning(t('common.filename_required'));
+    fileName.value = t('common.template_name');
     return;
   }
   loading.value = true;

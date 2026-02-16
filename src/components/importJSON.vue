@@ -39,6 +39,9 @@ import useMaterial from '@/hooks/useMaterial';
 import { Message } from 'view-ui-plus';
 import modalSzie from '@/components/common/modalSzie';
 import { Spin } from 'view-ui-plus';
+import { useI18n } from 'vue-i18n';
+
+const { t } = useI18n();
 
 const { canvasEditor } = useSelect();
 const { createTmpl, routerToId } = useMaterial();
@@ -68,7 +71,7 @@ const createDesign = () => {
 const customSizeCreate = async (w, h) => {
   const res = await createTmpl(w, h);
   routerToId(res.data.data.id);
-  Message.success('创建成功');
+  Message.success(t('common.create_success'));
 };
 </script>
 <style scoped lang="less">

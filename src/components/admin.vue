@@ -38,8 +38,10 @@ import useSelect from '@/hooks/select';
 import useAdmin from '@/hooks/useAdmin';
 const { updataTemplHander, createdTemplHander } = useAdmin();
 import { useRoute } from 'vue-router';
+import { useI18n } from 'vue-i18n';
 
 const { t } = useSelect();
+const { t: $t } = useI18n();
 
 const route = useRoute();
 
@@ -93,7 +95,7 @@ const addTempl = () => {
 
 const setTokenHandel = () => {
   setToken(String(token.value));
-  Message.success('复制成功');
+  Message.success($t('common.save_success'));
 };
 </script>
 

@@ -39,9 +39,12 @@
     "modalTitle": "WaterMark Setting",
     "setting": {
       "name": "Mark Name",
+      "name_required": "Watermark name cannot be empty",
       "size": "Mark Size",
       "color": "Color",
       "angle": "Mark Angle",
+      "horizontal": "Horizontal",
+      "diagonal": "Diagonal",
       "position": {
         "label": "Mark Position",
         "lt": "Left Top",
@@ -333,5 +336,43 @@
     "addTemplCheckTip": "Template name cannot be empty"
   },
   "batch": "Batch",
-  "mine": "Mine"
+  "mine": "Mine",
+  "colorModes": {
+    "solid": "Solid",
+    "gradient": "Gradient",
+    "pattern": "Pattern"
+  },
+  "common": {
+    "copy_success": "Copy successful",
+    "create_success": "Created successfully",
+    "delete_success": "Deleted successfully",
+    "save_success": "Saved successfully",
+    "rename": "Rename",
+    "rename_folder": "Rename folder",
+    "delete": "Delete",
+    "new_folder": "New folder",
+    "transfer_folder": "Transfer folder",
+    "select_transfer_folder": "Select transfer folder",
+    "enter_keyword": "Enter keyword",
+    "enter_filename": "Enter file name",
+    "filename_required": "File name cannot be empty",
+    "enter_folder_name": "Enter folder name",
+    "folder_name_required": "Folder name cannot be empty",
+    "template_name": "Template name",
+    "image_label": "Image",
+    "margin": "Margin"
+  },
+  "attributes_units": {
+    "sides": "Sides",
+    "font_size": "Font size",
+    "width_unit": "Width",
+    "margin_unit": "Margin"
+  },
+  "fonts": {
+    "han_style": "Han Style",
+    "dynacomware_bold": "DynaComware Bold"
+  },
+  "dateFormat": {
+    "full": "YYYY-MM-DD HH:mm"
+  }
 }

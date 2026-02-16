@@ -18,8 +18,8 @@
         </Button>
         <template #list>
           <DropdownMenu>
-            <DropdownItem name="reName">重命名</DropdownItem>
-            <DropdownItem name="delete">删除</DropdownItem>
+            <DropdownItem name="reName">{{ t('common.rename') }}</DropdownItem>
+            <DropdownItem name="delete">{{ t('common.delete') }}</DropdownItem>
           </DropdownMenu>
         </template>
       </Dropdown>
@@ -30,8 +30,10 @@
 <script setup name="ImportTmpl">
 import fileTypeIcon from '@/assets/icon/fileType.png';
 import useMaterial from '@/hooks/useMaterial';
+import { useI18n } from 'vue-i18n';
 
 const { reNameFileType, removeFileType } = useMaterial();
+const { t } = useI18n();
 
 import { Modal, Input, Message } from 'view-ui-plus';
 
@@ -60,18 +62,18 @@ const fileName = ref('');
 const reNameFile = () => {
   fileName.value = props.name;
   Modal.confirm({
-    title: '重命名文件夹',
+    title: t('common.rename_folder'),
     render: (h) => {
       return h(Input, {
         size: 'large',
         modelValue: fileName,
         autofocus: true,
-        placeholder: '请输入文件夹名称',
+        placeholder: t('common.enter_folder_name'),
       });
     },
     onOk: async () => {
       if (fileName.value === '') {
-        Message.warning('文件夹名称不能为空');
+        Message.warning(t('common.folder_name_required'));
         return;
       }
       await reNameFileType(fileName.value, props.itemId);

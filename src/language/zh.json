@@ -107,9 +107,12 @@
     "modalTitle": "配置水印",
     "setting": {
       "name": "水印名称",
+      "name_required": "水印名字不能为空",
       "size": "水印大小",
       "color": "水印颜色",
       "angle": "水印角度",
+      "horizontal": "横向",
+      "diagonal": "倾斜",
       "position": {
         "label": "水印位置",
         "lt": "左上角",
@@ -259,5 +262,43 @@
     "addTemplCheckTip": "模板名称不能为空"
   },
   "mine": "我的",
-  "batch": "批量"
+  "batch": "批量",
+  "colorModes": {
+    "solid": "纯色",
+    "gradient": "渐变",
+    "pattern": "图案"
+  },
+  "common": {
+    "copy_success": "复制成功",
+    "create_success": "创建成功",
+    "delete_success": "删除成功",
+    "save_success": "保存成功",
+    "rename": "重命名",
+    "rename_folder": "重命名文件夹",
+    "delete": "删除",
+    "new_folder": "新建文件夹",
+    "transfer_folder": "迁移目录",
+    "select_transfer_folder": "请选择迁移目录",
+    "enter_keyword": "请输入关键词",
+    "enter_filename": "请输入文件名称",
+    "filename_required": "文件名称不能为空",
+    "enter_folder_name": "请输入文件夹名称",
+    "folder_name_required": "文件夹名称不能为空",
+    "template_name": "模板名称",
+    "image_label": "图片",
+    "margin": "边距"
+  },
+  "attributes_units": {
+    "sides": "边数",
+    "font_size": "字号",
+    "width_unit": "宽度",
+    "margin_unit": "边距"
+  },
+  "fonts": {
+    "han_style": "汉体",
+    "dynacomware_bold": "华康金刚黑"
+  },
+  "dateFormat": {
+    "full": "YYYY[年]MM[月]DD[日] HH:mm"
+  }
 }

@@ -22,7 +22,7 @@
       />
     </div>
     <div class="setting-item font-selector">
-      <span class="mr-10px">选择字体</span>
+      <span class="mr-10px">{{ $t('attributes.font') }}</span>
       <Select class="w-320" v-model="waterMarkState.fontFamily" @on-change="changeFontFamily">
         <Option v-for="item in fontsList" :value="item.name" :key="`font-${item.name}`">
           <div class="font-item" v-if="!item.img">{{ item.name }}</div>
@@ -60,8 +60,8 @@
 
       <div>
         <RadioGroup v-model="waterMarkState.isRotate">
-          <Radio :label="0">横向</Radio>
-          <Radio :label="1">倾斜</Radio>
+          <Radio :label="0">{{ $t('waterMark.setting.horizontal') }}</Radio>
+          <Radio :label="1">{{ $t('waterMark.setting.diagonal') }}</Radio>
         </RadioGroup>
       </div>
     </div>
@@ -69,7 +69,7 @@
       <Button type="text" @click="onCleanUpWaterMark">
         {{ `${$t('cleanUp')}${$t('waterMark.text')}` }}
       </Button>
-      <Button type="primary" @click="onModalOk">确定</Button>
+      <Button type="primary" @click="onModalOk">{{ $t('ok') }}</Button>
     </template>
   </Modal>
 </template>
@@ -79,6 +79,9 @@ import { cloneDeep, debounce } from 'lodash-es';
 import useSelect from '@/hooks/select';
 // import { useFont } from '@/hooks';
 import { Message } from 'view-ui-plus';
+import { useI18n } from 'vue-i18n';
+
+const { t: $t } = useI18n();
 enum POSITION {
   lt = 'Left_Top',
   lb = 'Left_Right',
@@ -126,7 +129,7 @@ const onCleanUpWaterMark = () => {
 };
 
 const onModalOk = async () => {
-  if (!waterMarkState.text) return Message.warning('水印名字不能为空');
+  if (!waterMarkState.text) return Message.warning($t('waterMark.setting.name_required'));
   const ops: IDrawOps = cloneDeep(waterMarkState);
   ops.isRotate = !!ops.isRotate; // 转为对应类型  后续再统一处理类型
   await canvasEditor.drawWaterMark(ops);
